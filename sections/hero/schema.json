@@ -19,7 +19,7 @@
       "type": "url",
       "label": "Vídeo (MP4)",
       "group": "Mídia",
-      "help": "Endereço https de um arquivo MP4 ou WebM. Ele toca sem som, em repetição, depois que a página carrega; o primeiro banner fica como capa."
+      "help": "Endereço https de um arquivo MP4 ou WebM. Ele toca sem som, em repetição, depois que a página carrega, sobre o primeiro banner, que serve de capa: sem banner, o vídeo não aparece."
     },
     {
       "id": "eyebrow",

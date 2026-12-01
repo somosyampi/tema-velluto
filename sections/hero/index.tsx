@@ -8,7 +8,7 @@ const LABELS = { region: 'Destaques', slide: 'Ir para o banner {index} de {total
 export default function Hero({ settings, store }: Props) {
   const id = useId()
   const banners: Banner[] = settings.banners
-  const video: string | null = settings.video
+  const video: string | null = banners.length ? settings.video : null
   const primary = cta(settings)
   const secondary = cta(settings, 'cta2')
   const written = Boolean(settings.eyebrow || settings.title || settings.text || primary || secondary)
