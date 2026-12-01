@@ -271,8 +271,8 @@
     "group": "Títulos",
     "options": [
       {
-        "value": "\"Bodoni Moda\",\"Bodoni Moda Fallback\"",
-        "label": "Bodoni Moda"
+        "value": "\"Instrument Serif\",\"Instrument Serif Fallback\"",
+        "label": "Instrument Serif"
       },
       {
         "value": "\"Playfair Display\",\"Playfair Display Fallback\"",
@@ -291,7 +291,7 @@
         "label": "Georgia"
       }
     ],
-    "default": "\"Bodoni Moda\",\"Bodoni Moda Fallback\"",
+    "default": "\"Instrument Serif\",\"Instrument Serif Fallback\"",
     "css": "--font-title"
   },
   {

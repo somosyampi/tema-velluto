@@ -16,7 +16,7 @@
   --footer-fg: #f4e9e4;
   --notice-bg: var(--accent);
   --notice-fg: var(--on-accent);
-  --title: var(--font-title, 'Bodoni Moda', 'Bodoni Moda Fallback'), Georgia, serif;
+  --title: var(--font-title, 'Instrument Serif', 'Instrument Serif Fallback'), Georgia, serif;
   --body: var(--font-body, 'Montserrat', 'Montserrat Fallback'), 'Helvetica Neue', Arial, sans-serif;
   --gutter: clamp(18px, 4.4vw, 56px);
   --max: calc(var(--page-width, 1400) * 1px);
@@ -78,8 +78,6 @@ ol {
 h1,
 h2 {
   font: var(--title-weight, 400) 1em / calc(var(--title-leading, 102) / 100) var(--title);
-  /* No tamanho ótico que o navegador escolhe nos títulos grandes (96), os filetes da Bodoni somem nas telas 1x. */
-  font-variation-settings: 'opsz' 28;
   letter-spacing: calc(var(--title-tracking, -1) * 0.01em);
   text-transform: var(--title-case, none);
   text-wrap: balance;
