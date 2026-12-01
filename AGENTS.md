@@ -43,7 +43,10 @@ arquivo, como trabalhar no tema.
    confere o formato.
 7. **Um CSS só,** sem framework: cada regra pesa em todas as páginas. Cor, fonte e medida vêm dos tokens das
    configurações globais (`css` no `settings_schema.json`); seção com cor própria usa `--block-bg` e `--block-fg`.
-8. **Valor padrão não afirma nada pelo lojista.** Texto padrão é exemplo editável; avaliação, preço e política
+8. **Os estilos são configurações globais.** Cabeçalho, menu, sacola, rodapé, card, galeria, informações do
+   produto e filtros têm cada um 2 ou 3 desenhos, escolhidos em `select` no `settings_schema.json`, para que os
+   presets os combinem. Estilo novo muda o desenho, não só a cor.
+9. **Valor padrão não afirma nada pelo lojista.** Texto padrão é exemplo editável; avaliação, preço e política
    de verdade só entram com os dados da loja. Seção que pede dado da loja mostra exemplo só na prévia do editor.
 
 ## As tonalidades

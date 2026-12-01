@@ -23,10 +23,15 @@ $ yampi theme push -m "Troca o título do banner"
   foto), ingredientes e benefícios, e kits de presente.
 - **Tonalidades:** na página de produto, a variação de cor, tom ou tonalidade vira bolinhas de cor. Os nomes
   comuns já têm cor, e o lojista dá cor aos outros nas configurações do tema.
+- **Estilos:** cabeçalho clássico, em linha ou mínimo, fixo e transparente sobre o banner, com o menu em gaveta
+  lateral ou em tela cheia; sacola lateral, central ou flutuante; rodapé em colunas, centralizado ou com a marca
+  grande; card clássico, em cartão ou em moldura; fotos do produto com miniaturas ao lado, embaixo ou em grade, e
+  a descrição em acordeão ou em abas; filtros na lateral, no topo ou na gaveta.
 - **Configurações:** cores (fundo, superfície, texto, acento, botões, bordas, promoção, cabeçalho, rodapé e barra
   de aviso), fontes e escala dos títulos e do texto, rótulos, botões, largura, espaçamento, cantos, formato das
-  fotos, cards de produto, cabeçalho e animações.
-- **Presets:** Rosé (o padrão), Noir (escuro, com dourado) e Champagne (claro, moderno, em caixa alta).
+  fotos, cards de produto e animações.
+- **Presets:** Rosé (o padrão, clássico), Noir (escuro, com dourado, cabeçalho transparente, cards em cartão e
+  fotos em grade) e Champagne (claro e moderno, cabeçalho mínimo, cards em moldura oval e rodapé centralizado).
 
 ## Estrutura
 
