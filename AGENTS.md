@@ -1,6 +1,6 @@
 # tema-velluto
 
-O Velluto é um tema da vitrine nova da Yampi. A plataforma da Yampi monta o modelo de cada página com o
+O Velluto é um tema de beleza da vitrine nova da Yampi. A plataforma da Yampi monta o modelo de cada página com o
 núcleo (`@yampi/storefront-core`), e o tema só devolve o HTML. O [README](README.md) explica o uso; este
 arquivo, como trabalhar no tema.
 
@@ -8,13 +8,14 @@ arquivo, como trabalhar no tema.
 
 - `theme.json`: nome, versão (semver), os hosts externos que as seções usam e o `catalog`, com o que o catálogo de
   temas mostra: descrição, destaques, novidades da versão, imagens de `public/catalogo/` e a loja de demonstração.
-- `config/`: as configurações globais (`settings_schema.json`) e os presets.
+- `config/`: as configurações globais (`settings_schema.json`) e os presets (Rosé, Noir e Champagne).
 - `sections/<nome>/`: o `schema.json`, que é o que o editor mostra, e o `index.tsx`, com o HTML da seção, que
-  recebe as `SectionProps` do núcleo. Seção ainda sem `index.tsx` sai do `switch` do `src/page.tsx` até migrar.
+  recebe as `SectionProps` do núcleo. Toda seção tem o seu `index.tsx`: o `src/page.tsx` só monta a página.
 - `templates/` e `groups/`: as seções iniciais de cada página, o cabeçalho e o rodapé.
 - `src/`: o Worker (`index.tsx`), a montagem da página (`page.tsx`), o código do navegador e as ilhas
-  (`client.tsx`), o que mais de uma seção usa (`shared.tsx`) e os substitutos de `next/*` (`shims/`).
-- `styles/`: um CSS só, com os tokens em `:root`.
+  (`client.tsx`), o que mais de uma seção usa (`shared.tsx`, `card.tsx`, `listing.tsx`, `tones.ts` e
+  `social.tsx`) e os substitutos de `next/*` (`shims/`).
+- `styles/`: um CSS só, com os tokens em `:root`, e as fontes em `fonts.css`.
 - `public/`: fontes e imagens, servidas em `/_yampi/tema/`.
 
 ## Regras
@@ -22,7 +23,7 @@ arquivo, como trabalhar no tema.
 1. **O tema só desenha.** Recebe o modelo pronto e devolve HTML; não busca dados nem chama API. Os valores
    de cada loja vêm do editor, pela API, e nunca moram no tema.
 2. **O HTML de cada seção mora na pasta dela.** Do `@yampi/store-components`, use só as peças de comportamento
-   (preço, card de produto, carrinho, variação, `https`), não seções inteiras.
+   (preço, carrinho, variação, filtros, `https`), não seções inteiras. O card de produto é do tema (`src/card.tsx`).
 3. **Só quatro pacotes:** `react`, `react-dom`, `@yampi/store-components` e `@yampi/storefront-core`, além dos
    arquivos do tema. O build roda sem rede, com as versões que a plataforma escolhe, e recusa qualquer outro
    import.
@@ -32,19 +33,32 @@ arquivo, como trabalhar no tema.
      com o nome e as props;
    - no navegador, o `src/client.tsx` o registra no `ISLANDS`.
 
-   Sem uma das pontas, o componente fica sem comportamento.
+   Sem uma das pontas, o componente fica sem comportamento. Menu, busca, filtros, ordenação, pontos do look e
+   cartela de tons são popover, `<details>` e rádios; o resto do `client.tsx` só liga o vídeo do banner depois do
+   load e põe o foco no campo da busca.
 5. **O `schema.json` é o contrato com o editor e com a API.** Patch e minor só acrescentam campos, com valor
    padrão. Renomear, trocar o tipo ou tirar um campo ou uma seção é versão major e pede migração da configuração
    das lojas.
-6. **Host externo** (imagem, iframe) que uma seção usa é declarado em `hosts`, no `theme.json`, e o build
+6. **Host externo** (imagem, iframe, vídeo) que uma seção usa é declarado em `hosts`, no `theme.json`, e o build
    confere o formato.
-7. **Um CSS só,** sem framework: cada regra pesa em todas as páginas.
+7. **Um CSS só,** sem framework: cada regra pesa em todas as páginas. Cor, fonte e medida vêm dos tokens das
+   configurações globais (`css` no `settings_schema.json`); seção com cor própria usa `--block-bg` e `--block-fg`.
+8. **Valor padrão não afirma nada pelo lojista.** Texto padrão é exemplo editável; avaliação, preço e política
+   de verdade só entram com os dados da loja. Seção que pede dado da loja mostra exemplo só na prévia do editor.
+
+## As tonalidades
+
+A variação cujo nome começa com cor, tom ou tonalidade vira bolinhas na página de produto. O `src/tones.ts` acha
+a cor de cada valor (a da plataforma, quando ela mandar; a lista "Cores dos tons" das configurações; ou a tabela
+de nomes comuns) e escreve um `<style>` curto na página, por posição (`.options:nth-of-type`), porque a
+`ProductView` do pacote desenha os botões. Sem cor para todos os valores, a variação fica em botões de texto. O
+`npm test` confere essa conta.
 
 ## Antes de dar por pronto
 
-- `npm run build`: valida o contrato e compila.
-- Confira no navegador as páginas que a mudança toca, pelo conteúdo, na prévia de uma loja de teste: o
-  `yampi theme push` devolve o link.
+- `npm test` e `npm run build`: o primeiro confere as tonalidades; o segundo valida o contrato e compila.
+- Confira no navegador as páginas que a mudança toca, pelo conteúdo, em 390, 768 e 1440 px, na prévia de uma loja
+  de teste: o `yampi theme push` devolve o link. Confira também os três presets.
 - Numa migração de seção, o HTML tem de sair igual ao de antes, página por página.
 
 ## Publicação
