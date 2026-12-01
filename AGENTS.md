@@ -17,8 +17,6 @@ arquivo, como trabalhar no tema.
   `social.tsx`) e os substitutos de `next/*` (`shims/`).
 - `styles/`: um CSS só, com os tokens em `:root`, e as fontes em `fonts.css`.
 - `public/`: fontes e imagens, servidas em `/_yampi/tema/`.
-- `demo/banners/`: os banners de demonstração em webp, com os HTML de origem e os créditos das fotos. Ficam fora
-  de `public/` para não irem no pacote do tema; as fotos são lidas pela URL do banco e não entram no git.
 
 ## Regras
 
