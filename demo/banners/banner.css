@@ -259,7 +259,7 @@ h1 em {
   content: '';
   position: absolute;
   inset: 1.6vmin 1.6vmin 0;
-  border: 1px solid color-mix(in srgb, #fff 55%, transparent);
+  border: 2px solid color-mix(in srgb, var(--gold) 85%, #fff);
   border-bottom: 0;
   border-radius: inherit;
 }
