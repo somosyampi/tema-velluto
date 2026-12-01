@@ -3,6 +3,10 @@
     { "id": "hero", "type": "hero" },
     { "id": "categorias", "type": "categories" },
     { "id": "vitrine", "type": "shelf" },
+    { "id": "tons", "type": "shades" },
+    { "id": "look", "type": "shop-look" },
+    { "id": "ingredientes", "type": "ingredients" },
+    { "id": "presentes", "type": "gift-kits" },
     { "id": "avaliacoes", "type": "testimonials" },
     { "id": "historia", "type": "story" },
     { "id": "perguntas", "type": "faq" }

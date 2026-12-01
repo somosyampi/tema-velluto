@@ -1,0 +1,114 @@
+{
+  "name": "Cartela de tons",
+  "icon": "palette",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "Encontre o seu tom"
+    },
+    {
+      "id": "title",
+      "type": "textarea",
+      "label": "Título",
+      "default": "Um tom para\ncada *pele*",
+      "help": "Cada linha é uma linha do título. Palavras entre *asteriscos* ganham o destaque dos títulos."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "default": "Toque nas amostras para ver cada tom."
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Tons",
+      "help": "Cada tom é um produto da loja, com a cor da amostra.",
+      "max": 12,
+      "fields": [
+        {
+          "id": "product",
+          "type": "product",
+          "label": "Produto"
+        },
+        {
+          "id": "color",
+          "type": "color",
+          "label": "Cor da amostra",
+          "help": "Vazio, a cor vem do nome do tom ou das cores dos tons nas configurações do tema."
+        },
+        {
+          "id": "name",
+          "type": "text",
+          "label": "Nome do tom",
+          "help": "Vazio, vale o nome do produto."
+        }
+      ]
+    },
+    {
+      "id": "side",
+      "type": "select",
+      "label": "Foto",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "start",
+          "label": "À esquerda"
+        },
+        {
+          "value": "end",
+          "label": "À direita"
+        }
+      ],
+      "default": "end",
+      "display": "buttons"
+    },
+    {
+      "id": "space",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "none",
+          "label": "Sem"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores"
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
+    }
+  ]
+}
