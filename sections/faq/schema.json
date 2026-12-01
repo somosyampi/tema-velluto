@@ -52,7 +52,7 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Na página de cada produto, as amostras mostram a cor de cada tom. Na dúvida entre dois, fale com a gente pelos nossos canais de atendimento: ajudamos você a escolher."
+                  "text": "Na página de cada produto, as amostras mostram a cor de cada tom. Compare as amostras com a luz do dia e escolha a que fica mais perto do seu tom de pele."
                 }
               ]
             }
@@ -79,19 +79,6 @@
               "children": [
                 {
                   "text": "Você vê todas as opções no checkout, com as parcelas e os descontos de cada uma."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "question": "Posso trocar ou devolver um produto?",
-          "answer": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Sim. Você tem até 7 dias depois de receber o pedido para desistir da compra. Veja as condições na nossa página de trocas."
                 }
               ]
             }

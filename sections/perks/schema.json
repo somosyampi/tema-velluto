@@ -97,23 +97,7 @@
           "label": "Texto"
         }
       ],
-      "default": [
-        {
-          "icon": "shipment",
-          "title": "Entrega para todo o Brasil",
-          "text": "Frete calculado no checkout"
-        },
-        {
-          "icon": "credit-card",
-          "title": "Parcele sua compra",
-          "text": "No cartão de crédito"
-        },
-        {
-          "icon": "lock",
-          "title": "Compra segura",
-          "text": "Dados protegidos"
-        }
-      ]
+      "help": "Vazia, mostra as condições da própria loja: parcelas, desconto no Pix, frete no checkout e compra segura."
     },
     {
       "id": "icon_color",

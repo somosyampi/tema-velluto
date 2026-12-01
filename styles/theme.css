@@ -2615,18 +2615,28 @@ body:has(.home > yampi-section:first-of-type > .hero:not([data-layout='split'], 
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr) minmax(0, 1fr);
   }
 
+  .ingredients[data-layout='side'] .ingredients-body {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    max-width: 920px;
+    margin-inline: auto;
+  }
+
+  .ingredients[data-layout='side'] .ingredients-media {
+    order: -1;
+  }
+
   .ingredients[data-layout='around'] .ingredient-list:first-child {
     text-align: right;
   }
 
-  .ingredients[data-layout='around'] .ingredient-list li {
+  .ingredients:is([data-layout='around'], [data-layout='side']) .ingredient-list li {
     border: 0;
     padding: 0;
   }
 }
 
 @media (max-width: 899.98px) {
-  .ingredients[data-layout='around'] .ingredients-media {
+  .ingredients:is([data-layout='around'], [data-layout='side']) .ingredients-media {
     order: -1;
   }
 }

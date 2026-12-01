@@ -52,24 +52,7 @@
           "label": "Benefício"
         }
       ],
-      "default": [
-        {
-          "name": "Ácido hialurônico",
-          "text": "Atrai e segura a água na pele, para uma hidratação que dura o dia inteiro."
-        },
-        {
-          "name": "Vitamina C",
-          "text": "Ilumina, uniformiza o tom e protege a pele dos danos do dia a dia."
-        },
-        {
-          "name": "Niacinamida",
-          "text": "Refina a textura e equilibra a oleosidade, sem pesar."
-        },
-        {
-          "name": "Óleo de rosa mosqueta",
-          "text": "Nutre, devolve a maciez e deixa um perfume suave de rosa."
-        }
-      ]
+      "help": "Cada item é um ingrediente com o benefício dele. Vazia, a seção só aparece com exemplos na prévia do editor."
     },
     {
       "id": "numbers",

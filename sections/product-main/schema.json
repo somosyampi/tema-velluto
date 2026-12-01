@@ -65,8 +65,8 @@
       "type": "textarea",
       "label": "Garantias da compra",
       "group": "Compra",
-      "default": "Pagamento seguro\nTroca em até 7 dias depois da entrega",
-      "help": "Uma por linha, embaixo do botão de compra. Vazio, não aparece."
+      "help": "Uma por linha, embaixo do botão de compra: as garantias que a sua loja oferece. Vazio, não aparece.",
+      "placeholder": "Troca em até 7 dias"
     },
     {
       "id": "show_kits",

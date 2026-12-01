@@ -1,10 +1,18 @@
 import { Block, Frame, Head, type Props, type Settings } from '../../src/shared'
 
-export default function Ingredients({ settings }: Props) {
+const EXAMPLES = [
+  { name: 'Ácido hialurônico', text: 'Atrai e segura a água na pele, para uma hidratação que dura o dia inteiro.' },
+  { name: 'Vitamina C', text: 'Ilumina, uniformiza o tom e protege a pele dos danos do dia a dia.' },
+  { name: 'Niacinamida', text: 'Refina a textura e equilibra a oleosidade, sem pesar.' },
+  { name: 'Óleo de rosa mosqueta', text: 'Nutre, devolve a maciez e deixa um perfume suave de rosa.' },
+]
+
+export default function Ingredients({ settings, preview }: Props) {
   const banner = settings.banners[0] ?? null
-  const items = (settings.items as Settings[]).filter((item) => item.name)
+  const written = (settings.items as Settings[]).filter((item) => item.name)
+  const items = written.length || !preview ? written : EXAMPLES
   if (!items.length) return null
-  const around = Boolean(banner) && items.length > 1
+  const layout = banner ? (items.length > 1 ? 'around' : 'side') : 'grid'
   const half = Math.ceil(items.length / 2)
 
   const list = (part: Settings[], offset = 0) => (
@@ -24,16 +32,16 @@ export default function Ingredients({ settings }: Props) {
   )
 
   return (
-    <Block settings={settings} className="ingredients" data-layout={around ? 'around' : 'grid'} data-shape={settings.shape || undefined}>
+    <Block settings={settings} className="ingredients" data-layout={layout} data-shape={settings.shape || undefined}>
       <Head settings={settings} />
       <div className="ingredients-body">
-        {around ? (
+        {banner ? (
           <>
             {list(items.slice(0, half))}
             <div className="ingredients-media">
               <Frame banner={banner} alt={banner.name} sizes="(min-width: 900px) 32vw, 80vw" />
             </div>
-            {list(items.slice(half), half)}
+            {items.length > 1 && list(items.slice(half), half)}
           </>
         ) : (
           list(items)
