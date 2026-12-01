@@ -7,6 +7,25 @@
   "static": true,
   "settings": [
     {
+      "id": "gallery",
+      "type": "select",
+      "label": "Miniaturas das fotos",
+      "group": "Fotos",
+      "options": [
+        {
+          "value": "side",
+          "label": "Ao lado"
+        },
+        {
+          "value": "below",
+          "label": "Embaixo"
+        }
+      ],
+      "default": "side",
+      "display": "buttons",
+      "help": "No celular, as miniaturas ficam sempre embaixo."
+    },
+    {
       "id": "show_breadcrumbs",
       "type": "boolean",
       "label": "Trilha de navegação",
@@ -46,19 +65,27 @@
       "type": "text",
       "label": "Texto do botão de compra",
       "group": "Compra",
-      "placeholder": "Adicionar à sacola",
-      "default": "Adicionar à sacola"
+      "default": "Adicionar à sacola",
+      "placeholder": "Adicionar à sacola"
     },
     {
       "id": "low_stock",
       "type": "number",
       "label": "Aviso de estoque baixo",
       "group": "Compra",
-      "help": "Com até quantas unidades o produto avisa que está acabando; 0 desliga o aviso.",
       "min": 0,
       "max": 20,
       "step": 1,
-      "default": 5
+      "default": 5,
+      "help": "Com até quantas unidades o produto avisa que está acabando; 0 desliga o aviso."
+    },
+    {
+      "id": "assurances",
+      "type": "textarea",
+      "label": "Garantias da compra",
+      "group": "Compra",
+      "default": "Pagamento seguro\nTroca em até 7 dias depois da entrega",
+      "help": "Uma por linha, embaixo do botão de compra. Vazio, não aparece."
     },
     {
       "id": "show_kits",

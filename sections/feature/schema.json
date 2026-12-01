@@ -1,5 +1,5 @@
 {
-  "name": "Banner com produtos",
+  "name": "Produtos em destaque",
   "icon": "image-banner-marketing",
   "pages": [
     "home",
@@ -10,16 +10,23 @@
   ],
   "settings": [
     {
-      "id": "title",
+      "id": "eyebrow",
       "type": "text",
+      "label": "Sobretítulo",
+      "default": "Em destaque"
+    },
+    {
+      "id": "title",
+      "type": "textarea",
       "label": "Título",
-      "default": "Destaque da coleção"
+      "default": "Os *essenciais*\nda estação",
+      "help": "Cada linha é uma linha do título. Palavras entre *asteriscos* ganham o destaque dos títulos."
     },
     {
       "id": "text",
       "type": "textarea",
-      "label": "Subtítulo",
-      "default": "Apresente aqui os produtos escolhidos para esta campanha."
+      "label": "Texto",
+      "default": "Escolha os produtos que contam a história desta campanha."
     },
     {
       "id": "banners",
@@ -28,16 +35,100 @@
       "max": 1
     },
     {
-      "id": "flip",
-      "type": "boolean",
-      "label": "Banner à direita",
-      "default": false
-    },
-    {
       "id": "products",
       "type": "products",
       "label": "Produtos",
       "max": 4
+    },
+    {
+      "id": "flip",
+      "type": "boolean",
+      "label": "Banner à direita",
+      "group": "Layout",
+      "default": false
+    },
+    {
+      "id": "shape",
+      "type": "select",
+      "label": "Formato da foto",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "",
+          "label": "Do tema"
+        },
+        {
+          "value": "arch",
+          "label": "Arco"
+        },
+        {
+          "value": "soft",
+          "label": "Suave"
+        },
+        {
+          "value": "rect",
+          "label": "Reto"
+        },
+        {
+          "value": "oval",
+          "label": "Oval"
+        }
+      ],
+      "default": "",
+      "display": "dropdown",
+      "help": "Do tema segue o formato das configurações globais."
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botão",
+      "help": "Vazio, o botão não aparece."
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botão",
+      "default": "/"
+    },
+    {
+      "id": "space",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "none",
+          "label": "Sem"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores"
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
     }
   ]
 }

@@ -6,7 +6,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "storefront-core-build . dist"
+    "build": "storefront-core-build . dist",
+    "test": "node --test src/tones.test.ts"
   },
   "dependencies": {
     "@yampi/store-components": "github:somosyampi/store-components#v0.3.6",

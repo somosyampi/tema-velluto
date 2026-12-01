@@ -1,12 +1,6 @@
 {
   "sections": [
-    {
-      "id": "announcement",
-      "type": "announcement"
-    },
-    {
-      "id": "header",
-      "type": "header"
-    }
+    { "id": "announcement", "type": "announcement" },
+    { "id": "header", "type": "header" }
   ]
 }

@@ -1,20 +1,10 @@
 {
   "sections": [
-    {
-      "id": "hero",
-      "type": "hero"
-    },
-    {
-      "id": "shelf",
-      "type": "shelf"
-    },
-    {
-      "id": "story",
-      "type": "story"
-    },
-    {
-      "id": "perks",
-      "type": "perks"
-    }
+    { "id": "hero", "type": "hero" },
+    { "id": "categorias", "type": "categories" },
+    { "id": "vitrine", "type": "shelf" },
+    { "id": "avaliacoes", "type": "testimonials" },
+    { "id": "historia", "type": "story" },
+    { "id": "perguntas", "type": "faq" }
   ]
 }

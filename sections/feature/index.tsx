@@ -1,35 +1,24 @@
-import { Price } from '@yampi/store-components/price'
 import type { CardProduct } from '@yampi/store-components/lib/types'
-import { exampleBanner, Photo, type Props } from '../../src/shared'
-import Image from '../../src/shims/image'
-import Link from '../../src/shims/link'
+import { ExampleGrid, Grid, cardOptions } from '../../src/card'
+import { Action, Block, Frame, Head, cta, exampleBanner, type Props } from '../../src/shared'
 
-export default function Feature({ settings, preview }: Props) {
+export default function Feature({ settings, store, model, preview }: Props) {
   const banner = settings.banners[0] ?? (preview ? exampleBanner(-1) : null)
+  const products = settings.products as CardProduct[]
+  if (!banner && !products.length && !preview) return null
 
   return (
-    <section className={settings.flip ? 'feature feature-flip' : 'feature'}>
+    <Block settings={settings} className="feature" data-flip={settings.flip || undefined} data-shape={settings.shape || undefined}>
       {banner && (
         <div className="feature-media">
-          <Photo banner={banner} sizes="(min-width: 900px) 42vw, 100vw" />
+          <Frame banner={banner} alt={banner.name} sizes="(min-width: 900px) 45vw, 100vw" />
         </div>
       )}
-      <div className="feature-text">
-        <p className="eyebrow">Em destaque</p>
-        <h2>{settings.title ?? ''}</h2>
-        <p>{settings.text ?? ''}</p>
-        <ul className="picks">
-          {(settings.products as CardProduct[]).map(({ name, slug, images, prices }) => (
-            <li key={slug}>
-              <Link href={`/produto/${slug}`}>
-                <span className="pick-media">{images.data[0]?.url && <Image src={images.data[0].url} alt="" fill sizes="72px" />}</span>
-                <span className="pick-name">{name}</span>
-              </Link>
-              <Price prices={prices.data} />
-            </li>
-          ))}
-        </ul>
+      <div className="feature-body">
+        <Head settings={settings} />
+        {products.length > 0 ? <Grid products={products} options={cardOptions(model.settings)} columns={2} /> : preview && <ExampleGrid count={2} columns={2} />}
+        <Action action={cta(settings)} storeUrl={store.base_url} ghost />
       </div>
-    </section>
+    </Block>
   )
 }

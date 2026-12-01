@@ -8,12 +8,26 @@
   "static": true,
   "settings": [
     {
+      "id": "about",
+      "type": "textarea",
+      "label": "Sobre a loja",
+      "group": "Marca",
+      "help": "Vazio, vale a descrição da loja."
+    },
+    {
+      "id": "payments",
+      "type": "boolean",
+      "label": "Formas de pagamento",
+      "group": "Marca",
+      "default": true
+    },
+    {
       "id": "whatsapp",
       "type": "boolean",
       "label": "WhatsApp",
       "group": "Contato",
-      "help": "Os contatos e as redes vêm dos dados da loja.",
-      "default": true
+      "default": true,
+      "help": "Os contatos e as redes vêm dos dados da loja."
     },
     {
       "id": "phone",
@@ -27,7 +41,14 @@
       "type": "boolean",
       "label": "E-mail",
       "group": "Contato",
-      "default": false
+      "default": true
+    },
+    {
+      "id": "instagram",
+      "type": "boolean",
+      "label": "Instagram",
+      "group": "Redes sociais",
+      "default": true
     },
     {
       "id": "facebook",
@@ -37,9 +58,9 @@
       "default": true
     },
     {
-      "id": "instagram",
+      "id": "tiktok",
       "type": "boolean",
-      "label": "Instagram",
+      "label": "TikTok",
       "group": "Redes sociais",
       "default": true
     },
@@ -58,18 +79,11 @@
       "default": true
     },
     {
-      "id": "tiktok",
-      "type": "boolean",
-      "label": "TikTok",
-      "group": "Redes sociais",
-      "default": true
-    },
-    {
       "id": "twitter",
       "type": "boolean",
       "label": "X (Twitter)",
       "group": "Redes sociais",
-      "default": true
+      "default": false
     }
   ]
 }

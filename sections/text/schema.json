@@ -13,6 +13,11 @@
   ],
   "settings": [
     {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo"
+    },
+    {
       "id": "text",
       "type": "richtext",
       "label": "Texto",
@@ -21,7 +26,7 @@
           "type": "paragraph",
           "children": [
             {
-              "text": "Use este espaço para contar a história da sua marca, explicar como funcionam as trocas ou dar um recado aos seus clientes."
+              "text": "Use este espaço para contar a história da sua marca, explicar como funcionam as trocas ou dar um recado às suas clientes."
             }
           ]
         }
@@ -31,38 +36,64 @@
       "id": "align",
       "type": "select",
       "label": "Alinhamento",
-      "display": "buttons",
-      "default": "center",
+      "group": "Layout",
       "options": [
         {
-          "value": "left",
+          "value": "start",
           "label": "Esquerda"
         },
         {
           "value": "center",
           "label": "Centro"
-        },
-        {
-          "value": "right",
-          "label": "Direita"
         }
-      ]
+      ],
+      "default": "center",
+      "display": "buttons"
     },
     {
       "id": "narrow",
       "type": "boolean",
       "label": "Largura reduzida",
+      "group": "Layout",
       "default": true
     },
     {
-      "id": "background_color",
+      "id": "space",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "none",
+          "label": "Sem"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    },
+    {
+      "id": "background",
       "type": "color",
-      "label": "Cor de fundo"
+      "label": "Cor de fundo",
+      "group": "Cores"
     },
     {
       "id": "text_color",
       "type": "color",
-      "label": "Cor do texto"
+      "label": "Cor do texto",
+      "group": "Cores"
     }
   ]
 }

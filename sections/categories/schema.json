@@ -1,5 +1,5 @@
 {
-  "name": "Categorias",
+  "name": "Lista de categorias",
   "icon": "grid-2-plus",
   "pages": [
     "home",
@@ -10,15 +10,22 @@
   ],
   "settings": [
     {
-      "id": "title",
+      "id": "eyebrow",
       "type": "text",
+      "label": "Sobretítulo"
+    },
+    {
+      "id": "title",
+      "type": "textarea",
       "label": "Título",
-      "default": "Compre por categoria"
+      "default": "Explore por *categoria*",
+      "help": "Cada linha é uma linha do título. Palavras entre *asteriscos* ganham o destaque dos títulos."
     },
     {
       "id": "items",
       "type": "list",
       "label": "Categorias",
+      "group": "Vazio, entram as categorias principais da loja.",
       "max": 12,
       "fields": [
         {
@@ -35,10 +42,125 @@
       ]
     },
     {
+      "id": "layout",
+      "type": "select",
+      "label": "Disposição",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "row",
+          "label": "Em linha, com rolagem"
+        },
+        {
+          "value": "grid",
+          "label": "Em grade"
+        }
+      ],
+      "default": "row",
+      "display": "dropdown"
+    },
+    {
+      "id": "columns",
+      "type": "number",
+      "label": "Categorias por linha no computador",
+      "group": "Layout",
+      "min": 3,
+      "max": 6,
+      "step": 1,
+      "default": 5
+    },
+    {
+      "id": "shape",
+      "type": "select",
+      "label": "Formato da foto",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "",
+          "label": "Do tema"
+        },
+        {
+          "value": "arch",
+          "label": "Arco"
+        },
+        {
+          "value": "circle",
+          "label": "Círculo"
+        },
+        {
+          "value": "soft",
+          "label": "Suave"
+        },
+        {
+          "value": "rect",
+          "label": "Reto"
+        }
+      ],
+      "default": "",
+      "display": "dropdown"
+    },
+    {
       "id": "names",
       "type": "boolean",
-      "label": "Mostrar os nomes",
+      "label": "Nomes das categorias",
+      "group": "Layout",
       "default": true
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "start",
+          "label": "Esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        }
+      ],
+      "default": "center",
+      "display": "buttons"
+    },
+    {
+      "id": "space",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "none",
+          "label": "Sem"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores"
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
     }
   ]
 }

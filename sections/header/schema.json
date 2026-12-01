@@ -11,6 +11,14 @@
       "id": "promotions",
       "type": "boolean",
       "label": "Promoções no menu",
+      "group": "Menu",
+      "default": true
+    },
+    {
+      "id": "subcategories",
+      "type": "boolean",
+      "label": "Subcategorias no menu",
+      "group": "Menu",
       "default": true
     },
     {
@@ -18,7 +26,7 @@
       "type": "text",
       "label": "Texto do campo",
       "group": "Busca",
-      "default": "Buscar"
+      "default": "O que você procura?"
     },
     {
       "id": "search_complete",
@@ -30,7 +38,7 @@
     {
       "id": "search_popular",
       "type": "boolean",
-      "label": "Mais buscados ao clicar no campo",
+      "label": "Mais buscados ao abrir a busca",
       "group": "Busca",
       "default": true
     }

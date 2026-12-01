@@ -19,10 +19,9 @@
       "type": "select",
       "label": "Alinhamento do título",
       "group": "Topo",
-      "display": "buttons",
       "options": [
         {
-          "value": "left",
+          "value": "start",
           "label": "Esquerda"
         },
         {
@@ -30,7 +29,8 @@
           "label": "Centro"
         }
       ],
-      "default": "center"
+      "default": "center",
+      "display": "buttons"
     },
     {
       "id": "show_breadcrumbs",
@@ -71,7 +71,6 @@
       "type": "select",
       "label": "Filtros",
       "group": "Filtros",
-      "display": "buttons",
       "options": [
         {
           "value": "sidebar",
@@ -87,6 +86,7 @@
         }
       ],
       "default": "sidebar",
+      "display": "buttons",
       "help": "No celular, os filtros abrem sempre num painel."
     },
     {
@@ -129,7 +129,7 @@
       "type": "text",
       "label": "Mensagem",
       "group": "Sem resultados",
-      "default": "Nenhuma peça encontrada para “{busca}”."
+      "default": "Nada encontrado para “{busca}”. Que tal outro termo?"
     },
     {
       "id": "show_popular",

@@ -1,8 +1,6 @@
 {
   "sections": [
-    {
-      "id": "footer",
-      "type": "footer"
-    }
+    { "id": "beneficios", "type": "perks" },
+    { "id": "footer", "type": "footer" }
   ]
 }

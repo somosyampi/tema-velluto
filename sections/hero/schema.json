@@ -10,7 +10,187 @@
       "id": "banners",
       "type": "banners",
       "label": "Banners",
-      "max": 6
+      "group": "Mídia",
+      "help": "Com mais de um, eles passam de lado. A arte para celular entra no celular.",
+      "max": 5
+    },
+    {
+      "id": "video",
+      "type": "url",
+      "label": "Vídeo (MP4)",
+      "group": "Mídia",
+      "help": "Endereço https de um arquivo MP4 ou WebM. Ele toca sem som, em repetição, depois que a página carrega; o primeiro banner fica como capa."
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Texto",
+      "default": "Nova coleção"
+    },
+    {
+      "id": "title",
+      "type": "textarea",
+      "label": "Título",
+      "group": "Texto",
+      "default": "A beleza\nem *veludo*",
+      "help": "Cada linha é uma linha do título. Palavras entre *asteriscos* ganham o destaque dos títulos."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Subtítulo",
+      "group": "Texto",
+      "default": "Tons que acompanham a pele, texturas que pedem toque."
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão principal",
+      "group": "Botões",
+      "default": "Descobrir",
+      "help": "Vazio, o botão não aparece."
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão principal",
+      "group": "Botões",
+      "default": "/"
+    },
+    {
+      "id": "cta2_label",
+      "type": "text",
+      "label": "Texto do botão secundário",
+      "group": "Botões",
+      "help": "Vazio, o botão não aparece."
+    },
+    {
+      "id": "cta2_link",
+      "type": "url",
+      "label": "Link do botão secundário",
+      "group": "Botões",
+      "default": "/"
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Disposição",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "full",
+          "label": "Foto inteira"
+        },
+        {
+          "value": "split",
+          "label": "Dividido"
+        }
+      ],
+      "default": "full",
+      "display": "buttons",
+      "help": "Dividido põe o texto de um lado e a foto do outro, no formato das fotos do tema: bom para fotos em pé."
+    },
+    {
+      "id": "height",
+      "type": "select",
+      "label": "Altura",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "full",
+          "label": "Tela cheia"
+        },
+        {
+          "value": "large",
+          "label": "Grande"
+        },
+        {
+          "value": "medium",
+          "label": "Média"
+        },
+        {
+          "value": "auto",
+          "label": "Da arte"
+        }
+      ],
+      "default": "large",
+      "display": "buttons",
+      "help": "Na foto inteira. Da arte mostra o banner inteiro, sem corte; as outras cortam as bordas da foto."
+    },
+    {
+      "id": "horizontal",
+      "type": "select",
+      "label": "Texto na horizontal",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "start",
+          "label": "Esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        },
+        {
+          "value": "end",
+          "label": "Direita"
+        }
+      ],
+      "default": "start",
+      "display": "buttons"
+    },
+    {
+      "id": "vertical",
+      "type": "select",
+      "label": "Texto na vertical",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "start",
+          "label": "Em cima"
+        },
+        {
+          "value": "center",
+          "label": "No meio"
+        },
+        {
+          "value": "end",
+          "label": "Embaixo"
+        }
+      ],
+      "default": "end",
+      "display": "buttons"
+    },
+    {
+      "id": "tone",
+      "type": "select",
+      "label": "Cor do texto",
+      "group": "Cores",
+      "options": [
+        {
+          "value": "light",
+          "label": "Clara"
+        },
+        {
+          "value": "dark",
+          "label": "Escura"
+        }
+      ],
+      "default": "light",
+      "display": "buttons",
+      "help": "Clara, sobre fotos escuras; escura, sobre fotos claras. Só na foto inteira."
+    },
+    {
+      "id": "overlay",
+      "type": "number",
+      "label": "Escurecer a foto (%)",
+      "group": "Cores",
+      "min": 0,
+      "max": 70,
+      "step": 5,
+      "default": 25,
+      "help": "Deixa o texto legível sobre qualquer foto. Só na foto inteira."
     }
   ]
 }

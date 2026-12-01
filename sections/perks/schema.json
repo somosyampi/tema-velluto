@@ -16,7 +16,7 @@
       "id": "items",
       "type": "list",
       "label": "Itens",
-      "max": 12,
+      "max": 6,
       "fields": [
         {
           "id": "icon",
@@ -87,74 +87,78 @@
           "display": "images"
         },
         {
+          "id": "title",
+          "type": "text",
+          "label": "Título"
+        },
+        {
           "id": "text",
-          "type": "richtext",
+          "type": "text",
           "label": "Texto"
         }
       ],
       "default": [
         {
           "icon": "shipment",
-          "text": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Envio rápido e garantido",
-                  "bold": true
-                },
-                {
-                  "text": ", para todo Brasil"
-                }
-              ]
-            }
-          ]
+          "title": "Entrega para todo o Brasil",
+          "text": "Frete calculado no checkout"
         },
         {
           "icon": "credit-card",
-          "text": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Parcele suas compras",
-                  "bold": true
-                },
-                {
-                  "text": " com cartão de crédito"
-                }
-              ]
-            }
-          ]
+          "title": "Parcele sua compra",
+          "text": "No cartão de crédito"
         },
         {
           "icon": "lock",
-          "text": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Loja confiável",
-                  "bold": true
-                },
-                {
-                  "text": " com tecnologia segura"
-                }
-              ]
-            }
-          ]
+          "title": "Compra segura",
+          "text": "Dados protegidos"
         }
       ]
     },
     {
       "id": "icon_color",
       "type": "color",
-      "label": "Cor dos ícones"
+      "label": "Cor dos ícones",
+      "group": "Cores",
+      "help": "Vazio, seguem os detalhes finos do tema."
+    },
+    {
+      "id": "space",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "none",
+          "label": "Sem"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores"
     },
     {
       "id": "text_color",
       "type": "color",
-      "label": "Cor do texto"
+      "label": "Cor do texto",
+      "group": "Cores"
     }
   ]
 }

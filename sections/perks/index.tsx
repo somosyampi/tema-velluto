@@ -1,35 +1,34 @@
-import { RichText } from '@yampi/store-components/rich-text'
 import type { CSSProperties } from 'react'
 import { ICONS } from '../../src/icons'
-import type { Props, Settings } from '../../src/shared'
+import { Block, type Props, type Settings } from '../../src/shared'
 
 export default function Perks({ settings }: Props) {
-  if (!settings.items.length) return false
+  const items = (settings.items as Settings[]).filter((item) => item.title || item.text)
+  if (!items.length) return null
 
   return (
-    <ul className="perks" style={{ '--perk-icon': settings.icon_color ?? undefined, '--perk-text': settings.text_color ?? undefined } as CSSProperties}>
-      {settings.items.map((item: Settings, index: number) => {
-        const shape = ICONS[item.icon ?? '']
+    <Block settings={settings} className="perks" label="Vantagens da loja" style={{ '--perk-icon': settings.icon_color ?? undefined, '--count': items.length } as CSSProperties}>
+      <ul>
+        {items.map((item, index) => {
+          const shape = ICONS[item.icon ?? '']
 
-        return (
-          <li key={index}>
-            {shape && (
-              <svg className="perk-icon" viewBox={shape.viewBox} fill="currentColor" aria-hidden="true">
-                {shape.paths.map(({ d, evenodd }) => (
-                  <path key={d} d={d} fillRule={evenodd ? 'evenodd' : undefined} clipRule={evenodd ? 'evenodd' : undefined} />
-                ))}
-              </svg>
-            )}
-            {typeof item.text === 'string' ? (
-              <span dangerouslySetInnerHTML={{ __html: item.text }} />
-            ) : (
-              <span>
-                <RichText value={item.text} inline />
-              </span>
-            )}
-          </li>
-        )
-      })}
-    </ul>
+          return (
+            <li key={index}>
+              {shape && (
+                <svg className="perk-icon" viewBox={shape.viewBox} fill="currentColor" aria-hidden="true">
+                  {shape.paths.map(({ d, evenodd }) => (
+                    <path key={d} d={d} fillRule={evenodd ? 'evenodd' : undefined} clipRule={evenodd ? 'evenodd' : undefined} />
+                  ))}
+                </svg>
+              )}
+              <p>
+                {item.title && <strong>{item.title}</strong>}
+                {item.text && <span>{item.text}</span>}
+              </p>
+            </li>
+          )
+        })}
+      </ul>
+    </Block>
   )
 }

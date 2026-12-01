@@ -7,10 +7,27 @@
   "limit": 1,
   "settings": [
     {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "Complete a rotina"
+    },
+    {
       "id": "title",
       "type": "text",
       "label": "Título",
-      "default": "Você também pode gostar"
+      "default": "Você também vai *amar*",
+      "help": "Palavras entre *asteriscos* ganham o destaque dos títulos."
+    },
+    {
+      "id": "columns",
+      "type": "number",
+      "label": "Produtos por linha no computador",
+      "group": "Layout",
+      "min": 3,
+      "max": 5,
+      "step": 1,
+      "default": 4
     }
   ]
 }

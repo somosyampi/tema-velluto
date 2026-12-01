@@ -11,10 +11,9 @@
       "type": "select",
       "label": "Alinhamento do título",
       "group": "Topo",
-      "display": "buttons",
       "options": [
         {
-          "value": "left",
+          "value": "start",
           "label": "Esquerda"
         },
         {
@@ -22,7 +21,8 @@
           "label": "Centro"
         }
       ],
-      "default": "center"
+      "default": "center",
+      "display": "buttons"
     },
     {
       "id": "show_breadcrumbs",
@@ -44,7 +44,7 @@
       "label": "Atalhos para as subcategorias",
       "group": "Topo",
       "default": true,
-      "help": "Nas páginas de categoria que têm subcategorias."
+      "help": "Nas categorias que têm subcategorias."
     },
     {
       "id": "columns",
@@ -71,7 +71,6 @@
       "type": "select",
       "label": "Filtros",
       "group": "Filtros",
-      "display": "buttons",
       "options": [
         {
           "value": "sidebar",
@@ -87,6 +86,7 @@
         }
       ],
       "default": "sidebar",
+      "display": "buttons",
       "help": "No celular, os filtros abrem sempre num painel."
     },
     {
