@@ -51,7 +51,7 @@ trabalhar no tema.
 Servidas pelo próprio tema, em `woff2`, com os subconjuntos `latin` e `latin-ext`, todas do Google Fonts e sob a
 [SIL Open Font License 1.1](https://openfontlicense.org):
 
-- [Cormorant Garamond](https://fonts.google.com/specimen/Cormorant+Garamond), dos títulos;
+- [Bodoni Moda](https://fonts.google.com/specimen/Bodoni+Moda), dos títulos;
 - [Montserrat](https://fonts.google.com/specimen/Montserrat), do texto;
 - [Playfair Display](https://fonts.google.com/specimen/Playfair+Display), a alternativa dos títulos, no preset Noir.
 

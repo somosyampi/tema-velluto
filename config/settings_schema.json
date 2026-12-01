@@ -271,8 +271,8 @@
     "group": "Títulos",
     "options": [
       {
-        "value": "\"Cormorant Garamond\",\"Cormorant Garamond Fallback\"",
-        "label": "Cormorant Garamond"
+        "value": "\"Bodoni Moda\",\"Bodoni Moda Fallback\"",
+        "label": "Bodoni Moda"
       },
       {
         "value": "\"Playfair Display\",\"Playfair Display Fallback\"",
@@ -291,7 +291,7 @@
         "label": "Georgia"
       }
     ],
-    "default": "\"Cormorant Garamond\",\"Cormorant Garamond Fallback\"",
+    "default": "\"Bodoni Moda\",\"Bodoni Moda Fallback\"",
     "css": "--font-title"
   },
   {
@@ -414,10 +414,6 @@
       {
         "value": "\"Montserrat\",\"Montserrat Fallback\"",
         "label": "Montserrat"
-      },
-      {
-        "value": "\"Cormorant Garamond\",\"Cormorant Garamond Fallback\"",
-        "label": "Cormorant Garamond"
       },
       {
         "value": "system-ui,-apple-system,\"Segoe UI\",Roboto",

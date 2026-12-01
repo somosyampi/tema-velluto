@@ -8,7 +8,6 @@ const css = fonts + theme
 
 const FONT_FILES: [string, string][] = [
   ['Montserrat', 'montserrat-v31-latin.woff2'],
-  ['Cormorant', 'cormorant-garamond-v21-latin.woff2'],
   ['Playfair', 'playfair-display-v40-latin.woff2'],
 ]
 
