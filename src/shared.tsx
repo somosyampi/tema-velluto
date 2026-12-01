@@ -94,7 +94,9 @@ export const artSize = (banner: Banner, art: 'desktop' | 'mobile' = 'desktop', f
 type ArtProps = { banner: Banner; storeUrl: string; sizes: string; priority?: boolean; className?: string; link?: boolean; alt?: string }
 
 export function Art({ banner, storeUrl, sizes, priority = false, className, link = true, alt = banner.name }: ArtProps) {
-  const common = { alt, sizes, loading: priority ? 'eager' : 'lazy', fetchPriority: priority ? 'high' : undefined } as const
+  const linked = link && Boolean(banner.link)
+  // A foto é o único conteúdo do link: sem alt, ele ficaria sem nome para quem usa leitor de tela.
+  const common = { alt: linked ? alt || banner.name : alt, sizes, loading: priority ? 'eager' : 'lazy', fetchPriority: priority ? 'high' : undefined } as const
   const desktop = getImageProps({ ...common, src: banner.image_url, ...artSize(banner, 'desktop', WIDE) }).props
   const mobile = banner.mobile_image_url && getImageProps({ ...common, src: banner.mobile_image_url, ...artSize(banner, 'mobile') }).props
 
@@ -105,7 +107,7 @@ export function Art({ banner, storeUrl, sizes, priority = false, className, link
     </picture>
   )
 
-  return link && banner.link ? <Link href={toRoute(banner.link, storeUrl)}>{picture}</Link> : picture
+  return linked ? <Link href={toRoute(banner.link!, storeUrl)}>{picture}</Link> : picture
 }
 
 export function Frame({ banner, sizes, shape, alt = '', priority = false }: { banner: Banner; sizes: string; shape?: string; alt?: string; priority?: boolean }) {
