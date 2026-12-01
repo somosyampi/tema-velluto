@@ -1,6 +1,6 @@
 {
   "name": "Velluto",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "model": 2,
   "hosts": {
     "frame": [
@@ -22,7 +22,7 @@
       "Filtros, ordenação e página de produto com parcelas e Pix"
     ],
     "changes": [
-      "Primeira versão do tema."
+      "Nos banners promocionais em mosaico, o banner grande passa a ocupar a altura das duas linhas, sem deixar vão embaixo."
     ],
     "demo": "https://tema-velluto.yampi-store.com",
     "images": [
