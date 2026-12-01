@@ -16,7 +16,11 @@ export default function Feature({ settings, store, model, preview }: Props) {
       )}
       <div className="feature-body">
         <Head settings={settings} />
-        {products.length > 0 ? <Grid products={products} options={cardOptions(model.settings)} columns={2} /> : preview && <ExampleGrid count={2} columns={2} />}
+        {products.length > 0 ? (
+          <Grid products={products} options={cardOptions(model.settings)} columns={banner ? 2 : 4} />
+        ) : (
+          preview && <ExampleGrid count={2} columns={2} />
+        )}
         <Action action={cta(settings)} storeUrl={store.base_url} ghost />
       </div>
     </Block>

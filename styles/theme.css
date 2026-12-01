@@ -1881,7 +1881,7 @@ body:has(.home > yampi-section:first-of-type > .hero:not([data-layout='split'], 
 }
 
 @media (min-width: 900px) {
-  .feature {
+  .feature:has(.feature-media) {
     grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
   }
 
