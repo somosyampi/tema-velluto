@@ -76,7 +76,7 @@ export function ExampleGrid({ count = 4, columns = 4 }: { count?: number; column
 type GridProps ={ products: CardProduct[]; options: CardOptions; columns?: number; mobile?: number; eager?: number; layout?: string }
 
 export function Grid({ products, options, columns = 4, mobile = 2, eager = 0, layout }: GridProps) {
-  const sizes = cardSizes(columns, mobile)
+  const sizes = layout === 'list' ? '120px' : cardSizes(columns, mobile)
 
   return (
     <ul className="grid" data-layout={layout} style={{ '--columns': columns, '--columns-tablet': Math.min(columns, 3), '--columns-mobile': mobile } as CSSProperties}>
