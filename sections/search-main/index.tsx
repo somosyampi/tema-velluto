@@ -18,7 +18,7 @@ function Popular({ title, terms }: { title: string | null; terms: string[] }) {
 
 export default function SearchMain({ settings, model }: Props) {
   const term = model.page === 'listing' ? (model.listing.extra?.q ?? '') : ''
-  const fill = (text: string | null) => (text ?? '').replaceAll('{busca}', term)
+  const fill = (text: string | null) => (text ?? '').replaceAll('{busca}', () => term)
   const terms = model.page === 'search-empty' ? model.popular : model.page === 'listing' ? model.listing.popular : undefined
   const popular = settings.show_popular && terms?.length ? <Popular title={settings.popular_title} terms={terms} /> : null
 
