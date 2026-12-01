@@ -1942,7 +1942,7 @@ body:not(:has(.home)) .notice[data-only-home] {
 }
 
 .testimonials[data-layout='spotlight'] .quotes {
-  grid-auto-columns: 100%;
+  grid-auto-columns: 88%;
   grid-auto-flow: column;
   gap: 0;
   overflow-x: auto;
@@ -1981,6 +1981,12 @@ body:not(:has(.home)) .notice[data-only-home] {
 .testimonials[data-layout='spotlight'] .quotes::scroll-marker-group {
   display: flex;
   justify-content: center;
+}
+
+@supports selector(::scroll-marker) {
+  .testimonials[data-layout='spotlight'] .quotes {
+    grid-auto-columns: 100%;
+  }
 }
 
 .faq {
