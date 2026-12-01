@@ -1408,6 +1408,10 @@ body:has(.home > yampi-section:first-of-type > .hero:not([data-layout='split'], 
     grid-column: 2;
   }
 
+  .banners[data-mosaic] .banner {
+    grid-template-rows: minmax(0, 1fr);
+  }
+
   .banners[data-mosaic] .frame,
   .banners[data-mosaic] .frame img {
     height: 100%;
