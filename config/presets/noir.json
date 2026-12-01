@@ -36,7 +36,15 @@
     "card_ratio": "3 / 4",
     "card_fit": "cover",
     "card_inset": 0,
-    "header_layout": "left",
-    "density": 1.3
+    "density": 1.3,
+    "header_style": "inline",
+    "menu_mobile": "drawer",
+    "header_transparent": true,
+    "cart_layout": "modal",
+    "footer_style": "brand",
+    "card_style": "boxed",
+    "product_gallery": "grid",
+    "product_info": "tabs",
+    "listing_filters": "top"
   }
 }

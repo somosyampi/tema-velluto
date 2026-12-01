@@ -80,13 +80,14 @@ export function ListingContent({ model, listing, settings, empty, children, afte
   const options: [Sort | undefined, string][] = [[undefined, LABELS.featured], ...sorts.map((sort): [Sort, string] => [sort, SORTS[sort]])]
   const current = options.find(([sort]) => sort === state.sort_by)?.[1] ?? LABELS.featured
   const filtering = Object.values(state.filters ?? {}).flat().length
-  const shown = settings.filters === 'hidden' ? [] : facets
+  const filters = (model.settings.listing_filters as string) || 'sidebar'
+  const shown = filters === 'hidden' ? [] : facets
   const about = settings.show_description !== false && description && state.page === 1 && (
     <section className="prose listing-about" dangerouslySetInnerHTML={{ __html: prose(description, 2) }} />
   )
 
   return (
-    <div className="page listing" data-align={settings.title_align} data-filters={settings.filters}>
+    <div className="page listing" data-align={settings.title_align} data-filters={filters}>
       <header className="listing-head">
         {settings.show_breadcrumbs !== false && <Crumbs trail={found?.parent ? [{ name: found.parent.name, href: `/${found.parent.slug}` }] : []} current={title} siteUrl={siteUrl} />}
         <h1>{title}</h1>

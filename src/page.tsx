@@ -68,7 +68,7 @@ export function Page({ model }: { model: Model }) {
       </a>
       <CartProvider checkout={store.checkout} labels={CART_LABELS} {...cartOptions(model.settings)}>
         <Sections model={model} sections={model.groups?.header ?? []} group="header" />
-        <main id="conteudo">
+        <main id="conteudo" data-card={(model.settings.card_style as string) || 'classic'}>
           <Content model={model} />
         </main>
         <Sections model={model} sections={model.groups?.footer ?? []} group="footer" />

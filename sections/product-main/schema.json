@@ -7,25 +7,6 @@
   "static": true,
   "settings": [
     {
-      "id": "gallery",
-      "type": "select",
-      "label": "Miniaturas das fotos",
-      "group": "Fotos",
-      "options": [
-        {
-          "value": "side",
-          "label": "Ao lado"
-        },
-        {
-          "value": "below",
-          "label": "Embaixo"
-        }
-      ],
-      "default": "side",
-      "display": "buttons",
-      "help": "No celular, as miniaturas ficam sempre embaixo."
-    },
-    {
       "id": "show_breadcrumbs",
       "type": "boolean",
       "label": "Trilha de navegação",

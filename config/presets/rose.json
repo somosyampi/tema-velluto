@@ -25,6 +25,14 @@
     "button_shape": "999px",
     "media_shape": "999px 999px 0 0",
     "card_blend": "multiply",
-    "header_layout": "center"
+    "header_style": "classic",
+    "menu_mobile": "drawer",
+    "header_transparent": false,
+    "cart_layout": "drawer",
+    "footer_style": "columns",
+    "card_style": "classic",
+    "product_gallery": "side",
+    "product_info": "accordion",
+    "listing_filters": "sidebar"
   }
 }

@@ -6,13 +6,22 @@ import type { Props } from '../../src/shared'
 import Image from '../../src/shims/image'
 
 const CART_LABELS = { open_one: 'Abrir sacola, {count} item', open_other: 'Abrir sacola, {count} itens' }
+const STYLES: Record<string, [layout: string, menu: string]> = { classic: ['center', 'inline'], inline: ['left', 'inline'], minimal: ['center', 'drawer'] }
 
 export default function Header({ settings, store, model }: Props) {
-  const { header_layout: layout, menu_style: menu, header_sticky: sticky } = model.settings
+  const { header_style: style, menu_mobile: mobile, header_sticky: sticky, header_transparent: transparent } = model.settings
+  const [layout, menu] = STYLES[style as string] ?? STYLES.classic
   const promotions = settings.promotions ? store.promotions : []
 
   return (
-    <header className="site-header" data-layout={layout ?? 'center'} data-menu={menu ?? 'inline'} data-sticky={sticky === false ? undefined : ''}>
+    <header
+      className="site-header"
+      data-layout={layout}
+      data-menu={menu}
+      data-mobile={mobile ?? 'drawer'}
+      data-sticky={sticky === false ? undefined : ''}
+      data-transparent={transparent ? '' : undefined}
+    >
       <div className="masthead">
         <button className="icon-button menu-open" popoverTarget="menu" aria-label="Abrir menu">
           <MenuIcon />

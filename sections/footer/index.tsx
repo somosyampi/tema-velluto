@@ -1,12 +1,14 @@
 import { Payments } from '@yampi/store-components/payments'
 import { whatsappUrl } from '@yampi/store-components/topbar'
+import type { CSSProperties } from 'react'
 import type { Props } from '../../src/shared'
 import { NETWORKS } from '../../src/social'
 
 const cnpj = (digits: string) => digits.replace(/^(\d{2})(\d{3})(\d{3})(\d{4})(\d{2})$/, '$1.$2.$3/$4-$5')
 
-export default function Footer({ settings, store }: Props) {
+export default function Footer({ settings, store, model }: Props) {
   const { company } = store
+  const style = (model.settings.footer_style as string) || 'columns'
   const about = settings.about || store.description
   const profiles = Object.entries(NETWORKS).flatMap(([network, { label, icon }]) => {
     const url = settings[network] ? company.social[`${network}_url`] : null
@@ -18,7 +20,7 @@ export default function Footer({ settings, store }: Props) {
   const legal = [company.razao_social, company.cnpj && `CNPJ ${cnpj(company.cnpj)}`, company.address?.full_address].filter(Boolean).join(' · ')
 
   return (
-    <footer className="site-footer">
+    <footer className="site-footer" data-style={style}>
       <div className="footer-main">
         <div className="footer-brand">
           <p className="footer-name">{store.name}</p>
@@ -90,6 +92,11 @@ export default function Footer({ settings, store }: Props) {
         {settings.payments && store.payments.length > 0 && <Payments payments={store.payments} />}
         {legal && <p className="footer-legal">{legal}</p>}
       </div>
+      {style === 'brand' && (
+        <p className="footer-mark" aria-hidden="true" style={{ '--chars': store.name.length } as CSSProperties}>
+          {store.name}
+        </p>
+      )}
     </footer>
   )
 }

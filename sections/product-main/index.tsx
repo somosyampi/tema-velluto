@@ -7,21 +7,64 @@ import { productSchema } from '@yampi/store-components/lib/schema'
 import { ProductView } from '@yampi/store-components/product-view'
 import { Prose } from '@yampi/store-components/prose'
 import { Video } from '@yampi/store-components/video'
+import { Fragment, type ReactNode } from 'react'
 import { lines, type Props } from '../../src/shared'
 import { toneStyles, type Tone } from '../../src/tones'
 
 const PHOTO_SIZES = '(min-width: 900px) 52vw, 100vw'
 const THUMB = { width: 72, height: 90 }
+const TILE = { width: 480, height: 600 }
 const KIT_LABELS = { add: 'Adicionar kit à sacola' }
+
+type Panel = { id: string; title: string; open?: boolean; content: ReactNode }
+
+function Tabs({ panels }: { panels: Panel[] }) {
+  return (
+    <div className="info-tabs">
+      {panels.map((panel, index) => (
+        <Fragment key={panel.id}>
+          <input type="radio" name="informacoes" id={`info-${panel.id}`} defaultChecked={index === 0} />
+          <label htmlFor={`info-${panel.id}`}>{panel.title}</label>
+        </Fragment>
+      ))}
+      {panels.map((panel) => (
+        <section key={panel.id} className="info-panel" aria-label={panel.title}>
+          {panel.content}
+        </section>
+      ))}
+    </div>
+  )
+}
 
 export default function ProductMain({ settings, store, model }: Props) {
   if (model.page !== 'product') return null
   const { product, siteUrl } = model
   const tones = toneStyles(product.variations, (model.settings.tones ?? []) as Tone[])
   const assurances = lines(settings.assurances)
+  const gallery = (model.settings.product_gallery as string) || 'side'
+  const panels = [
+    product.description && { id: 'descricao', title: 'Descrição', open: settings.description_open, content: <Prose html={product.description} /> },
+    settings.show_specifications && product.specifications && { id: 'detalhes', title: 'Detalhes e modo de usar', content: <Prose html={product.specifications} /> },
+    settings.show_shipping && {
+      id: 'entrega',
+      title: 'Entrega e trocas',
+      content: (
+        <div className="prose">
+          <p>O frete e o prazo de entrega são calculados no checkout, a partir do seu CEP.</p>
+          <ul>
+            {store.pages.map((page) => (
+              <li key={page.slug}>
+                <a href={`/atendimento/${page.slug}`}>{page.name}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ),
+    },
+  ].filter((panel): panel is Panel => Boolean(panel))
 
   return (
-    <div className="page product-page" data-gallery={settings.gallery} data-tones={tones.toned || undefined}>
+    <div className="page product-page" data-gallery={gallery} data-tones={tones.toned || undefined}>
       <JsonLd
         data={productSchema({
           id: product.id,
@@ -57,7 +100,7 @@ export default function ProductMain({ settings, store, model }: Props) {
         lowStock={settings.low_stock}
         groups={product.groups}
         sizes={PHOTO_SIZES}
-        thumb={THUMB}
+        thumb={gallery === 'grid' ? TILE : THUMB}
         labels={{ add: settings.add_label || 'Adicionar à sacola', groups: 'Outros tons e versões' }}
       >
         {assurances.length > 0 && (
@@ -69,29 +112,14 @@ export default function ProductMain({ settings, store, model }: Props) {
         )}
         {settings.show_kits && product.kits.map((kit) => <KitOffer key={kit.id} kit={kit} labels={KIT_LABELS} />)}
         {settings.show_video && product.video && <Video url={product.video} title={`Vídeo de ${product.name}`} sizes={PHOTO_SIZES} />}
-        {product.description && (
-          <Accordion title="Descrição" open={settings.description_open}>
-            <Prose html={product.description} />
-          </Accordion>
-        )}
-        {settings.show_specifications && product.specifications && (
-          <Accordion title="Detalhes e modo de usar">
-            <Prose html={product.specifications} />
-          </Accordion>
-        )}
-        {settings.show_shipping && (
-          <Accordion title="Entrega e trocas">
-            <div className="prose">
-              <p>O frete e o prazo de entrega são calculados no checkout, a partir do seu CEP.</p>
-              <ul>
-                {store.pages.map((page) => (
-                  <li key={page.slug}>
-                    <a href={`/atendimento/${page.slug}`}>{page.name}</a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </Accordion>
+        {model.settings.product_info === 'tabs' && panels.length > 1 ? (
+          <Tabs panels={panels} />
+        ) : (
+          panels.map((panel) => (
+            <Accordion key={panel.id} title={panel.title} open={panel.open}>
+              {panel.content}
+            </Accordion>
+          ))
         )}
       </ProductView>
     </div>

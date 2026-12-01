@@ -107,41 +107,54 @@
     "css": "--header-fg"
   },
   {
-    "id": "header_layout",
+    "id": "header_style",
     "type": "select",
-    "label": "Logo",
+    "label": "Estilo",
     "group": "Cabeçalho",
     "options": [
       {
-        "value": "center",
-        "label": "No centro"
+        "value": "classic",
+        "label": "Clássico"
       },
-      {
-        "value": "left",
-        "label": "À esquerda"
-      }
-    ],
-    "default": "center",
-    "display": "buttons"
-  },
-  {
-    "id": "menu_style",
-    "type": "select",
-    "label": "Menu no computador",
-    "group": "Cabeçalho",
-    "options": [
       {
         "value": "inline",
-        "label": "Na barra"
+        "label": "Em linha"
       },
       {
-        "value": "drawer",
-        "label": "Na gaveta"
+        "value": "minimal",
+        "label": "Mínimo"
       }
     ],
-    "default": "inline",
+    "default": "classic",
     "display": "buttons",
-    "help": "No celular, o menu abre sempre numa gaveta."
+    "help": "Clássico: logo no centro e o menu embaixo. Em linha: logo à esquerda e o menu ao lado. Mínimo: logo no centro e o menu sempre na gaveta."
+  },
+  {
+    "id": "menu_mobile",
+    "type": "select",
+    "label": "Menu na gaveta",
+    "group": "Cabeçalho",
+    "options": [
+      {
+        "value": "drawer",
+        "label": "Lateral"
+      },
+      {
+        "value": "fullscreen",
+        "label": "Tela cheia"
+      }
+    ],
+    "default": "drawer",
+    "display": "buttons",
+    "help": "Como o menu abre no celular e, no estilo mínimo, também no computador."
+  },
+  {
+    "id": "header_transparent",
+    "type": "boolean",
+    "label": "Transparente sobre o banner principal",
+    "group": "Cabeçalho",
+    "default": false,
+    "help": "Na página inicial que abre com o banner em foto inteira. Ao rolar, o cabeçalho fixo ganha o fundo."
   },
   {
     "id": "header_sticky",
@@ -227,6 +240,29 @@
     "group": "Rodapé",
     "default": "#f4e9e4",
     "css": "--footer-fg"
+  },
+  {
+    "id": "footer_style",
+    "type": "select",
+    "label": "Estilo",
+    "group": "Rodapé",
+    "options": [
+      {
+        "value": "columns",
+        "label": "Colunas"
+      },
+      {
+        "value": "centered",
+        "label": "Centralizado"
+      },
+      {
+        "value": "brand",
+        "label": "Marca grande"
+      }
+    ],
+    "default": "columns",
+    "display": "buttons",
+    "help": "Colunas: a marca ao lado dos links. Centralizado: tudo ao centro, em poucas linhas. Marca grande: os links em cima e o nome da loja de ponta a ponta."
   },
   {
     "id": "font_title",
@@ -698,6 +734,29 @@
     "help": "Nas seções que pedem foto em destaque, como categorias, imagem com texto e ingredientes. Cada seção pode trocar."
   },
   {
+    "id": "card_style",
+    "type": "select",
+    "label": "Estilo",
+    "group": "Cards de produto",
+    "options": [
+      {
+        "value": "classic",
+        "label": "Clássico"
+      },
+      {
+        "value": "boxed",
+        "label": "Cartão"
+      },
+      {
+        "value": "framed",
+        "label": "Moldura"
+      }
+    ],
+    "default": "classic",
+    "display": "buttons",
+    "help": "Clássico: foto sobre a superfície e o texto embaixo. Cartão: tudo num bloco, com o botão de compra à vista. Moldura: foto no formato das fotos do tema, com filete dourado."
+  },
+  {
     "id": "card_ratio",
     "type": "select",
     "label": "Proporção da foto",
@@ -900,6 +959,74 @@
     "help": "O botão de sacola no card, que adiciona o produto sem variações sem abrir a página dele."
   },
   {
+    "id": "product_gallery",
+    "type": "select",
+    "label": "Fotos",
+    "group": "Página de produto",
+    "options": [
+      {
+        "value": "side",
+        "label": "Miniaturas ao lado"
+      },
+      {
+        "value": "below",
+        "label": "Miniaturas embaixo"
+      },
+      {
+        "value": "grid",
+        "label": "Em grade"
+      }
+    ],
+    "default": "side",
+    "display": "dropdown",
+    "help": "No celular, as fotos passam de lado, com as miniaturas embaixo."
+  },
+  {
+    "id": "product_info",
+    "type": "select",
+    "label": "Descrição e detalhes",
+    "group": "Página de produto",
+    "options": [
+      {
+        "value": "accordion",
+        "label": "Acordeão"
+      },
+      {
+        "value": "tabs",
+        "label": "Abas"
+      }
+    ],
+    "default": "accordion",
+    "display": "buttons"
+  },
+  {
+    "id": "listing_filters",
+    "type": "select",
+    "label": "Filtros",
+    "group": "Vitrines e busca",
+    "options": [
+      {
+        "value": "sidebar",
+        "label": "Na lateral"
+      },
+      {
+        "value": "top",
+        "label": "No topo"
+      },
+      {
+        "value": "drawer",
+        "label": "Na gaveta"
+      },
+      {
+        "value": "hidden",
+        "label": "Esconder"
+      }
+    ],
+    "default": "sidebar",
+    "display": "dropdown",
+    "help": "No celular, os filtros abrem sempre na gaveta."
+  },
+  {
     "id": "tones",
     "type": "list",
     "label": "Cores dos tons",
@@ -962,13 +1089,17 @@
         "label": "Lateral"
       },
       {
+        "value": "modal",
+        "label": "Central"
+      },
+      {
         "value": "dropdown",
         "label": "Flutuante"
       }
     ],
     "default": "drawer",
     "display": "buttons",
-    "help": "Lateral abre de lado, melhor no celular; flutuante desce do ícone da sacola."
+    "help": "Lateral abre de lado, como uma gaveta; central abre no meio da tela; flutuante desce do ícone da sacola."
   },
   {
     "id": "cart_item_savings",
