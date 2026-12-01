@@ -1,0 +1,159 @@
+{
+  "name": "Compre o look",
+  "icon": "tag",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "Compre o look"
+    },
+    {
+      "id": "title",
+      "type": "textarea",
+      "label": "Título",
+      "default": "A make *completa*",
+      "help": "Cada linha é uma linha do título. Palavras entre *asteriscos* ganham o destaque dos títulos."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "default": "Toque nos pontos da foto para ver cada produto usado."
+    },
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Foto",
+      "help": "Uma foto de quem usa os produtos. Os pontos ficam por cima dela.",
+      "max": 1
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Pontos",
+      "max": 6,
+      "fields": [
+        {
+          "id": "product",
+          "type": "product",
+          "label": "Produto"
+        },
+        {
+          "id": "x",
+          "type": "number",
+          "label": "Posição na horizontal (%)",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50,
+          "help": "0 é a borda esquerda da foto; 100, a direita."
+        },
+        {
+          "id": "y",
+          "type": "number",
+          "label": "Posição na vertical (%)",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50,
+          "help": "0 é o topo da foto; 100, o pé."
+        }
+      ]
+    },
+    {
+      "id": "side",
+      "type": "select",
+      "label": "Foto",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "start",
+          "label": "À esquerda"
+        },
+        {
+          "value": "end",
+          "label": "À direita"
+        }
+      ],
+      "default": "start",
+      "display": "buttons"
+    },
+    {
+      "id": "shape",
+      "type": "select",
+      "label": "Formato da foto",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "",
+          "label": "Do tema"
+        },
+        {
+          "value": "arch",
+          "label": "Arco"
+        },
+        {
+          "value": "soft",
+          "label": "Suave"
+        },
+        {
+          "value": "rect",
+          "label": "Reto"
+        },
+        {
+          "value": "oval",
+          "label": "Oval"
+        }
+      ],
+      "default": "soft",
+      "display": "dropdown",
+      "help": "Do tema segue o formato das configurações globais."
+    },
+    {
+      "id": "space",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "none",
+          "label": "Sem"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores"
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "name": "Rodapé",
+  "icon": "footer",
+  "pages": [],
+  "groups": [
+    "footer"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "about",
+      "type": "textarea",
+      "label": "Sobre a loja",
+      "group": "Marca",
+      "help": "Vazio, vale a descrição da loja."
+    },
+    {
+      "id": "payments",
+      "type": "boolean",
+      "label": "Formas de pagamento",
+      "group": "Marca",
+      "default": true
+    },
+    {
+      "id": "whatsapp",
+      "type": "boolean",
+      "label": "WhatsApp",
+      "group": "Contato",
+      "default": true,
+      "help": "Os contatos e as redes vêm dos dados da loja."
+    },
+    {
+      "id": "phone",
+      "type": "boolean",
+      "label": "Telefone",
+      "group": "Contato",
+      "default": false
+    },
+    {
+      "id": "email",
+      "type": "boolean",
+      "label": "E-mail",
+      "group": "Contato",
+      "default": true
+    },
+    {
+      "id": "instagram",
+      "type": "boolean",
+      "label": "Instagram",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "facebook",
+      "type": "boolean",
+      "label": "Facebook",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "tiktok",
+      "type": "boolean",
+      "label": "TikTok",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "youtube",
+      "type": "boolean",
+      "label": "YouTube",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "pinterest",
+      "type": "boolean",
+      "label": "Pinterest",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "twitter",
+      "type": "boolean",
+      "label": "X (Twitter)",
+      "group": "Redes sociais",
+      "default": false
+    }
+  ]
+}

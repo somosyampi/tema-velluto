@@ -1,0 +1,112 @@
+{
+  "name": "Banners promocionais",
+  "icon": "banner",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Banners",
+      "max": 3
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Disposição",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "row",
+          "label": "Lado a lado"
+        },
+        {
+          "value": "mosaic",
+          "label": "Mosaico"
+        }
+      ],
+      "default": "row",
+      "display": "buttons",
+      "help": "Mosaico pede três banners: um grande e dois menores."
+    },
+    {
+      "id": "flip",
+      "type": "boolean",
+      "label": "Banner grande à direita",
+      "group": "Layout",
+      "default": false,
+      "visible_if": {
+        "layout": "mosaic"
+      }
+    },
+    {
+      "id": "captions",
+      "type": "boolean",
+      "label": "Nome do banner embaixo",
+      "group": "Layout",
+      "default": false
+    },
+    {
+      "id": "shape",
+      "type": "select",
+      "label": "Formato da foto",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "",
+          "label": "Do tema"
+        },
+        {
+          "value": "arch",
+          "label": "Arco"
+        },
+        {
+          "value": "soft",
+          "label": "Suave"
+        },
+        {
+          "value": "rect",
+          "label": "Reto"
+        },
+        {
+          "value": "oval",
+          "label": "Oval"
+        }
+      ],
+      "default": "rect",
+      "display": "dropdown",
+      "help": "Do tema segue o formato das configurações globais."
+    },
+    {
+      "id": "space",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "none",
+          "label": "Sem"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

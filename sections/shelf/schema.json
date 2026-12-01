@@ -1,0 +1,122 @@
+{
+  "name": "Vitrine de produtos",
+  "icon": "collections-grid",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "Os mais desejados"
+    },
+    {
+      "id": "title",
+      "type": "textarea",
+      "label": "Título",
+      "help": "Vazio, vale o nome da coleção. Palavras entre *asteriscos* ganham o destaque dos títulos."
+    },
+    {
+      "id": "collection",
+      "type": "collection",
+      "label": "Coleção",
+      "products": 8
+    },
+    {
+      "id": "link_label",
+      "type": "text",
+      "label": "Link para a coleção",
+      "default": "Ver tudo",
+      "help": "Vazio, o link não aparece."
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Disposição",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "grid",
+          "label": "Grade"
+        },
+        {
+          "value": "carousel",
+          "label": "Carrossel"
+        }
+      ],
+      "default": "grid",
+      "display": "buttons"
+    },
+    {
+      "id": "columns",
+      "type": "number",
+      "label": "Produtos por linha no computador",
+      "group": "Layout",
+      "min": 3,
+      "max": 5,
+      "step": 1,
+      "default": 4
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "start",
+          "label": "Esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        }
+      ],
+      "default": "center",
+      "display": "buttons"
+    },
+    {
+      "id": "space",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "none",
+          "label": "Sem"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores"
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
+    }
+  ]
+}

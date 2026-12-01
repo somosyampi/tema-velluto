@@ -1,0 +1,123 @@
+{
+  "name": "Avaliações em destaque",
+  "icon": "stars",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "Avaliações"
+    },
+    {
+      "id": "title",
+      "type": "textarea",
+      "label": "Título",
+      "default": "Quem usa, *recomenda*",
+      "help": "Cada linha é uma linha do título. Palavras entre *asteriscos* ganham o destaque dos títulos."
+    },
+    {
+      "id": "reviews",
+      "type": "reviews",
+      "label": "Avaliações",
+      "max": 12
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Disposição",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "spotlight",
+          "label": "Uma por vez"
+        },
+        {
+          "value": "grid",
+          "label": "Em grade"
+        }
+      ],
+      "default": "spotlight",
+      "display": "buttons"
+    },
+    {
+      "id": "visible",
+      "type": "number",
+      "label": "Visíveis por vez na grade",
+      "group": "Layout",
+      "min": 2,
+      "max": 4,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "id": "product",
+      "type": "boolean",
+      "label": "Link para o produto avaliado",
+      "group": "Layout",
+      "default": true
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "start",
+          "label": "Esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        }
+      ],
+      "default": "center",
+      "display": "buttons"
+    },
+    {
+      "id": "space",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "none",
+          "label": "Sem"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores"
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
+    }
+  ]
+}

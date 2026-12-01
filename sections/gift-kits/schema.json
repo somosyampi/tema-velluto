@@ -1,0 +1,125 @@
+{
+  "name": "Kits de presente",
+  "icon": "gift",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "Presentes"
+    },
+    {
+      "id": "title",
+      "type": "textarea",
+      "label": "Título",
+      "default": "Kits para *presentear*",
+      "help": "Cada linha é uma linha do título. Palavras entre *asteriscos* ganham o destaque dos títulos."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "default": "Combinações prontas, embaladas com cuidado para quem você ama."
+    },
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Foto",
+      "max": 1
+    },
+    {
+      "id": "products",
+      "type": "products",
+      "label": "Kits",
+      "help": "Os kits cadastrados como produtos na loja.",
+      "max": 4
+    },
+    {
+      "id": "tag",
+      "type": "text",
+      "label": "Etiqueta da foto",
+      "default": "Presente",
+      "help": "Vazio, a etiqueta não aparece."
+    },
+    {
+      "id": "side",
+      "type": "select",
+      "label": "Foto",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "start",
+          "label": "À esquerda"
+        },
+        {
+          "value": "end",
+          "label": "À direita"
+        }
+      ],
+      "default": "start",
+      "display": "buttons"
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botão",
+      "default": "Ver todos os kits",
+      "help": "Vazio, o botão não aparece."
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botão",
+      "default": "/"
+    },
+    {
+      "id": "space",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "none",
+          "label": "Sem"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, a faixa usa a cor de acento."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores",
+      "help": "Vazio, usa o texto sobre o acento."
+    }
+  ]
+}

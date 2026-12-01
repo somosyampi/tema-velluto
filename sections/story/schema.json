@@ -1,0 +1,150 @@
+{
+  "name": "Imagem com texto",
+  "icon": "text-banners",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "Nossa história"
+    },
+    {
+      "id": "title",
+      "type": "textarea",
+      "label": "Título",
+      "default": "Cuidado que se\nsente na *pele*",
+      "help": "Cada linha é uma linha do título. Palavras entre *asteriscos* ganham o destaque dos títulos."
+    },
+    {
+      "id": "text",
+      "type": "richtext",
+      "label": "Texto",
+      "default": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Conte o que move a sua marca: de onde vêm as fórmulas, como cada tom é escolhido e o que torna os seus produtos especiais."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Imagens",
+      "help": "Com duas, elas aparecem lado a lado, desencontradas.",
+      "max": 2
+    },
+    {
+      "id": "side",
+      "type": "select",
+      "label": "Imagem",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "start",
+          "label": "À esquerda"
+        },
+        {
+          "value": "end",
+          "label": "À direita"
+        }
+      ],
+      "default": "start",
+      "display": "buttons"
+    },
+    {
+      "id": "shape",
+      "type": "select",
+      "label": "Formato da foto",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "",
+          "label": "Do tema"
+        },
+        {
+          "value": "arch",
+          "label": "Arco"
+        },
+        {
+          "value": "soft",
+          "label": "Suave"
+        },
+        {
+          "value": "rect",
+          "label": "Reto"
+        },
+        {
+          "value": "oval",
+          "label": "Oval"
+        }
+      ],
+      "default": "",
+      "display": "dropdown",
+      "help": "Do tema segue o formato das configurações globais."
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botão",
+      "default": "Conheça a marca",
+      "help": "Vazio, o botão não aparece."
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botão",
+      "default": "/"
+    },
+    {
+      "id": "space",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "none",
+          "label": "Sem"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores"
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
+    }
+  ]
+}

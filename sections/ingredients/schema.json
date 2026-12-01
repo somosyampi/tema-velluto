@@ -1,0 +1,152 @@
+{
+  "name": "Ingredientes e benefícios",
+  "icon": "flask",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "Fórmula"
+    },
+    {
+      "id": "title",
+      "type": "textarea",
+      "label": "Título",
+      "default": "O que tem *dentro*",
+      "help": "Cada linha é uma linha do título. Palavras entre *asteriscos* ganham o destaque dos títulos."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "default": "Ingredientes escolhidos pelo que fazem pela pele."
+    },
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Foto",
+      "help": "Uma textura, o produto aberto ou um ingrediente. Sem foto, os itens ficam em grade.",
+      "max": 1
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Ingredientes",
+      "max": 6,
+      "fields": [
+        {
+          "id": "name",
+          "type": "text",
+          "label": "Nome"
+        },
+        {
+          "id": "text",
+          "type": "textarea",
+          "label": "Benefício"
+        }
+      ],
+      "help": "Cada item é um ingrediente com o benefício dele. Vazia, a seção só aparece com exemplos na prévia do editor."
+    },
+    {
+      "id": "numbers",
+      "type": "boolean",
+      "label": "Numerar os itens",
+      "group": "Layout",
+      "default": true
+    },
+    {
+      "id": "shape",
+      "type": "select",
+      "label": "Formato da foto",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "",
+          "label": "Do tema"
+        },
+        {
+          "value": "arch",
+          "label": "Arco"
+        },
+        {
+          "value": "soft",
+          "label": "Suave"
+        },
+        {
+          "value": "rect",
+          "label": "Reto"
+        },
+        {
+          "value": "oval",
+          "label": "Oval"
+        }
+      ],
+      "default": "",
+      "display": "dropdown",
+      "help": "Do tema segue o formato das configurações globais."
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "start",
+          "label": "Esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        }
+      ],
+      "default": "center",
+      "display": "buttons"
+    },
+    {
+      "id": "space",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "none",
+          "label": "Sem"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores"
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
+    }
+  ]
+}

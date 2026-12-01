@@ -1,0 +1,153 @@
+{
+  "name": "Perguntas frequentes",
+  "icon": "question-circle",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "Ajuda"
+    },
+    {
+      "id": "title",
+      "type": "textarea",
+      "label": "Título",
+      "default": "Perguntas *frequentes*",
+      "help": "Cada linha é uma linha do título. Palavras entre *asteriscos* ganham o destaque dos títulos."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Perguntas",
+      "max": 20,
+      "fields": [
+        {
+          "id": "question",
+          "type": "text",
+          "label": "Pergunta"
+        },
+        {
+          "id": "answer",
+          "type": "richtext",
+          "label": "Resposta"
+        }
+      ],
+      "default": [
+        {
+          "question": "Como escolho o tom certo para mim?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Na página de cada produto, as amostras mostram a cor de cada tom. Compare as amostras com a luz do dia e escolha a que fica mais perto do seu tom de pele."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "Qual é o prazo de entrega?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "O prazo e o valor do frete aparecem no checkout, calculados a partir do seu CEP."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "Quais são as formas de pagamento?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Você vê todas as opções no checkout, com as parcelas e os descontos de cada uma."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Disposição",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "stacked",
+          "label": "Título em cima"
+        },
+        {
+          "value": "split",
+          "label": "Título ao lado"
+        }
+      ],
+      "default": "split",
+      "display": "buttons"
+    },
+    {
+      "id": "open_first",
+      "type": "boolean",
+      "label": "Primeira resposta aberta",
+      "group": "Layout",
+      "default": false
+    },
+    {
+      "id": "space",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "none",
+          "label": "Sem"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores"
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
+    }
+  ]
+}

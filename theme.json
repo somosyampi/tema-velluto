@@ -1,0 +1,55 @@
+{
+  "name": "Velluto",
+  "version": "1.0.1",
+  "model": 2,
+  "hosts": {
+    "frame": [
+      "https://www.youtube-nocookie.com"
+    ],
+    "img": [
+      "https://i.ytimg.com"
+    ]
+  },
+  "catalog": {
+    "description": "Um tema de luxo para lojas de beleza, maquiagem e perfumaria, em nude, rosé e bordô com detalhes dourados. Fotos em arco, serifas elegantes, amostras de tons e seções de look, ingredientes e kits de presente, pronto para o celular.",
+    "highlights": [
+      "Feito para maquiagem, perfumaria e cuidados com a pele",
+      "Tons das variações de cor viram amostras na página do produto",
+      "Cartela de tons, compre o look, ingredientes e kits de presente",
+      "Banner principal com vídeo, foto inteira ou dividida",
+      "Presets Rosé, Noir e Champagne, cada um com o seu estilo",
+      "Cores, fontes, botões, fotos e cards ajustáveis no editor",
+      "Filtros, ordenação e página de produto com parcelas e Pix"
+    ],
+    "changes": [
+      "Nos banners promocionais em mosaico, o banner grande passa a ocupar a altura das duas linhas, sem deixar vão embaixo."
+    ],
+    "demo": "https://tema-velluto.yampi-store.com",
+    "images": [
+      {
+        "src": "catalogo/inicio-computador.webp",
+        "alt": "Página inicial no computador, com o banner dividido em arco"
+      },
+      {
+        "src": "catalogo/inicio-celular.webp",
+        "alt": "Página inicial no celular"
+      },
+      {
+        "src": "catalogo/produto-computador.webp",
+        "alt": "Página de produto no computador, com fotos, preço e variações"
+      },
+      {
+        "src": "catalogo/produto-celular.webp",
+        "alt": "Página de produto no celular"
+      },
+      {
+        "src": "catalogo/categoria-computador.webp",
+        "alt": "Categoria Bolsas no computador, com subcategorias e ordenação"
+      },
+      {
+        "src": "catalogo/categoria-celular.webp",
+        "alt": "Categoria Bolsas no celular"
+      }
+    ]
+  }
+}
