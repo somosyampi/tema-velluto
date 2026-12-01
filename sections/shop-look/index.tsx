@@ -24,7 +24,7 @@ export default function ShopLook({ id, settings, preview }: Props) {
             key={index}
             className="look-spot"
             popoverTarget={spot(index)}
-            aria-label={`Ver ${product.name}`}
+            aria-label={`${index + 1}. ${product.name}`}
             style={{ left: `${x}%`, top: `${y}%`, anchorName: `--${spot(index)}` } as CSSProperties}
           >
             <span aria-hidden="true">{index + 1}</span>

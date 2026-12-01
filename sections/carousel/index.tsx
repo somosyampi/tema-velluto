@@ -14,7 +14,13 @@ export default function Carousel({ settings, store, preview }: Props) {
         {banners.map((banner) => (
           <li key={banner.id}>
             <figure>
-              <Art banner={banner} storeUrl={store.base_url} sizes={`(min-width: 900px) ${Math.round(100 / perView)}vw, 78vw`} className="frame" />
+              <Art
+                banner={banner}
+                storeUrl={store.base_url}
+                sizes={`(min-width: 900px) ${Math.round(100 / perView)}vw, 78vw`}
+                className="frame"
+                alt={settings.captions ? '' : banner.name}
+              />
               {settings.captions && banner.name && <figcaption>{banner.name}</figcaption>}
             </figure>
           </li>
