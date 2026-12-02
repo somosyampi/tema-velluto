@@ -1,5 +1,5 @@
 {
-  "name": "prova-tema-velluto",
+  "name": "tema-velluto",
   "main": "dist/worker.js",
   "no_bundle": true,
   "compatibility_date": "2026-09-01",
