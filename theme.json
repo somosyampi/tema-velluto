@@ -25,7 +25,8 @@
       "Busca com termos sugeridos pela loja antes dos mais buscados, e o título dessa lista editável",
       "Filtros com quantos grupos começam abertos, um aberto por vez e os filtros de marca e de categorias para ligar e desligar",
       "Cashback no produto em percentual, em reais ou automático, com texto editável e aviso do valor mínimo",
-      "Desconto por quantidade, kits e compre junto com título e estilo, e o desconto pelo valor da compra com título e nota"
+      "Desconto por quantidade, kits e compre junto com título e estilo, e o desconto pelo valor da compra com título e nota",
+      "Correção: as sugestões da busca abriam ao lado do campo, que ficava estreito no celular e largo demais no computador"
     ],
     "demo": "https://tema-velluto.yampi-store.com",
     "images": [
