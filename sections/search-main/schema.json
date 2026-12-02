@@ -67,6 +67,58 @@
       "default": 2
     },
     {
+      "id": "filters_open",
+      "type": "select",
+      "label": "Grupos abertos",
+      "group": "Filtros",
+      "options": [
+        {
+          "value": "all",
+          "label": "Todos"
+        },
+        {
+          "value": "3",
+          "label": "Os 3 primeiros"
+        },
+        {
+          "value": "2",
+          "label": "Os 2 primeiros"
+        },
+        {
+          "value": "1",
+          "label": "O primeiro"
+        },
+        {
+          "value": "0",
+          "label": "Nenhum"
+        }
+      ],
+      "default": "all",
+      "help": "Os outros grupos começam fechados. Onde os filtros aparecem fica nas configurações do tema, em Vitrines e busca."
+    },
+    {
+      "id": "filters_exclusive",
+      "type": "boolean",
+      "label": "Um grupo aberto por vez",
+      "group": "Filtros",
+      "default": false,
+      "help": "Abrir um grupo fecha o que estava aberto."
+    },
+    {
+      "id": "filter_brands",
+      "type": "boolean",
+      "label": "Filtro de marca",
+      "group": "Filtros",
+      "default": true
+    },
+    {
+      "id": "filter_categories",
+      "type": "boolean",
+      "label": "Filtro de categorias",
+      "group": "Filtros",
+      "default": true
+    },
+    {
       "id": "sort_best_sellers",
       "type": "boolean",
       "label": "Mais vendidos",
