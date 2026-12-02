@@ -151,11 +151,83 @@
       "help": "{percentual} vira o percentual; {minimo}, o valor mínimo da compra."
     },
     {
+      "id": "show_tiers",
+      "type": "boolean",
+      "label": "Desconto progressivo",
+      "group": "Destaques",
+      "default": true,
+      "help": "Os descontos por quantidade cadastrados no produto."
+    },
+    {
+      "id": "tiers_title",
+      "type": "text",
+      "label": "Título do desconto progressivo",
+      "group": "Destaques",
+      "visible_if": {
+        "show_tiers": true
+      },
+      "default": "Leve mais, pague menos"
+    },
+    {
+      "id": "tiers_style",
+      "type": "select",
+      "label": "Estilo do desconto progressivo",
+      "group": "Destaques",
+      "display": "buttons",
+      "visible_if": {
+        "show_tiers": true
+      },
+      "options": [
+        {
+          "value": "list",
+          "label": "Lista"
+        },
+        {
+          "value": "cards",
+          "label": "Lado a lado"
+        }
+      ],
+      "default": "list"
+    },
+    {
       "id": "show_kits",
       "type": "boolean",
       "label": "Kits",
-      "group": "Conteúdo",
-      "default": true
+      "group": "Destaques",
+      "default": true,
+      "help": "Os kits do catálogo que levam este produto."
+    },
+    {
+      "id": "kits_title",
+      "type": "text",
+      "label": "Título dos kits",
+      "group": "Destaques",
+      "visible_if": {
+        "show_kits": true
+      },
+      "default": "Leve o kit"
+    },
+    {
+      "id": "kits_style",
+      "type": "select",
+      "label": "Estilo dos kits",
+      "group": "Destaques",
+      "display": "buttons",
+      "visible_if": {
+        "show_kits": true
+      },
+      "options": [
+        {
+          "value": "boxed",
+          "label": "Em destaque"
+        },
+        {
+          "value": "list",
+          "label": "Simples"
+        }
+      ],
+      "default": "boxed",
+      "help": "Em destaque: num bloco na cor de superfície. Simples: sobre o fundo da página, entre linhas finas."
     },
     {
       "id": "show_video",

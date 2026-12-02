@@ -66,7 +66,7 @@ export default function ProductMain({ settings, store, model }: Props) {
   ].filter((panel): panel is Panel => Boolean(panel))
 
   return (
-    <div className="page product-page" data-gallery={gallery} data-tones={tones.toned || undefined}>
+    <div className="page product-page" data-gallery={gallery} data-tones={tones.toned || undefined} data-tiers={settings.tiers_style} data-kits={settings.kits_style}>
       <JsonLd
         data={productSchema({
           id: product.id,
@@ -93,7 +93,7 @@ export default function ProductMain({ settings, store, model }: Props) {
         prices={settings.show_installments ? product.prices : { ...product.prices, installments: undefined }}
         variations={product.variations}
         skus={product.skus}
-        tiers={product.tiers}
+        tiers={settings.show_tiers ? product.tiers : []}
         flags={product.flags}
         ratings={settings.show_ratings ? product.rated?.ratings : undefined}
         warranty={settings.show_warranty ? product.warranty : undefined}
@@ -109,6 +109,7 @@ export default function ProductMain({ settings, store, model }: Props) {
         labels={{
           add: settings.add_label || 'Adicionar à sacola',
           groups: 'Outros tons e versões',
+          ...(settings.tiers_title && { tiers: settings.tiers_title }),
           ...(settings.cashback_text && { cashback: cashbackText(settings.cashback_text) }),
           ...(settings.cashback_from_text && { cashbackFrom: cashbackText(settings.cashback_from_text) }),
         }}
@@ -120,7 +121,7 @@ export default function ProductMain({ settings, store, model }: Props) {
             ))}
           </ul>
         )}
-        {settings.show_kits && product.kits.map((kit) => <KitOffer key={kit.id} kit={kit} labels={KIT_LABELS} />)}
+        {settings.show_kits && product.kits.map((kit) => <KitOffer key={kit.id} kit={kit} labels={settings.kits_title ? { ...KIT_LABELS, eyebrow: settings.kits_title } : KIT_LABELS} />)}
         {settings.show_video && product.video && <Video url={product.video} title={`Vídeo de ${product.name}`} sizes={PHOTO_SIZES} />}
         {model.settings.product_info === 'tabs' && panels.length > 1 ? (
           <Tabs panels={panels} />

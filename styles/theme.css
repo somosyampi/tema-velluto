@@ -3918,6 +3918,19 @@ button.gallery-main:enabled {
   white-space: nowrap;
 }
 
+[data-tiers='cards'] .tiers ul {
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+}
+
+[data-tiers='cards'] .tiers button {
+  flex-direction: column;
+  gap: 6px;
+  justify-content: center;
+  height: 100%;
+  padding: 16px 10px;
+  text-align: center;
+}
+
 .customizations {
   margin: 24px 0 0;
   padding: 0;
@@ -4274,6 +4287,16 @@ button.gallery-main:enabled {
   width: 100%;
 }
 
+[data-kits='list'] .kit {
+  padding: 0 0 32px;
+  border-radius: 0;
+  background: none;
+}
+
+[data-kits='list'] .pick-media {
+  background: var(--surface);
+}
+
 .combos,
 .feedback {
   padding-top: clamp(64px, 8vw, 112px);
@@ -4296,6 +4319,22 @@ button.gallery-main:enabled {
 
 .combo + .combo {
   margin-top: 16px;
+}
+
+[data-combos='plain'] .combo {
+  padding-inline: 0;
+  border-block: 1px solid var(--line);
+  border-radius: 0;
+  background: none;
+}
+
+[data-combos='plain'] .combo + .combo {
+  margin-top: 0;
+  border-top: 0;
+}
+
+[data-combos='plain'] .combo-media {
+  background: var(--surface);
 }
 
 .combo-items {
