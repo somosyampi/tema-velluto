@@ -35,7 +35,7 @@ arquivo, como trabalhar no tema.
 
    Sem uma das pontas, o componente fica sem comportamento. Menu, busca, filtros, ordenação, pontos do look e
    cartela de tons são popover, `<details>` e rádios; o resto do `client.tsx` só liga o vídeo do banner depois do
-   load e põe o foco no campo da busca.
+   load.
 5. **O `schema.json` é o contrato com o editor e com a API.** Patch e minor só acrescentam campos, com valor
    padrão. Renomear, trocar o tipo ou tirar um campo ou uma seção é versão major e pede migração da configuração
    das lojas.
