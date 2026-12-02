@@ -40,7 +40,24 @@
       "type": "boolean",
       "label": "Mais buscados ao abrir a busca",
       "group": "Busca",
-      "default": true
+      "default": true,
+      "help": "Os termos que os clientes mais buscam na loja. Eles vêm das buscas feitas nela: numa loja nova, a lista começa vazia."
+    },
+    {
+      "id": "search_terms",
+      "type": "textarea",
+      "label": "Termos sugeridos",
+      "group": "Busca",
+      "placeholder": "Batom matte\nSérum vitamina C",
+      "help": "Um termo por linha. Aparecem ao abrir a busca, antes dos mais buscados."
+    },
+    {
+      "id": "search_title",
+      "type": "text",
+      "label": "Título das sugestões",
+      "group": "Busca",
+      "default": "Mais buscados",
+      "help": "O título da lista que aparece ao abrir a busca."
     }
   ]
 }

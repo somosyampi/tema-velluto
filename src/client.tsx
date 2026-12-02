@@ -66,8 +66,3 @@ function playVideos() {
 }
 if (document.readyState === 'complete') playVideos()
 else addEventListener('load', playVideos, { once: true })
-
-// O popover não leva o foco para dentro dele: o campo da busca o recebe ao abrir.
-document.getElementById('busca')?.addEventListener('toggle', (event) => {
-  if ((event as ToggleEvent).newState === 'open') (event.currentTarget as HTMLElement).querySelector('input')?.focus()
-})

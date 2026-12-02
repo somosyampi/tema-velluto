@@ -35,7 +35,7 @@ arquivo, como trabalhar no tema.
 
    Sem uma das pontas, o componente fica sem comportamento. Menu, busca, filtros, ordenação, pontos do look e
    cartela de tons são popover, `<details>` e rádios; o resto do `client.tsx` só liga o vídeo do banner depois do
-   load e põe o foco no campo da busca.
+   load.
 5. **O `schema.json` é o contrato com o editor e com a API.** Patch e minor só acrescentam campos, com valor
    padrão. Renomear, trocar o tipo ou tirar um campo ou uma seção é versão major e pede migração da configuração
    das lojas.
@@ -48,6 +48,32 @@ arquivo, como trabalhar no tema.
    presets os combinem. Estilo novo muda o desenho, não só a cor.
 9. **Valor padrão não afirma nada pelo lojista.** Texto padrão é exemplo editável; avaliação, preço e política
    de verdade só entram com os dados da loja. Seção que pede dado da loja mostra exemplo só na prévia do editor.
+
+## Estilo do tema
+
+- **Segmento:** beleza de luxo (maquiagem, perfumaria e cuidados com a pele), com cara de boutique e de presente.
+- **Tom:** sensorial e sofisticado, em nude, rosé e bordô com toques de dourado. Os textos falam de pele, tom e
+  textura ("Tons que acompanham a pele, texturas que pedem toque") e dizem "sacola". A palavra do título entre
+  `*asteriscos*` sai em itálico (`title_accent`).
+- **Tipografia:** Instrument Serif nos títulos, serifa estreita e delicada, grande e de linha justa (102%);
+  Montserrat no texto, em 15px e com folga (165%). Rótulos em 11px, maiúsculos e bem espaçados, com um fio
+  dourado antes; botões em maiúsculas espaçadas. A Playfair Display é a alternativa dos títulos, no Noir.
+- **Cores:** `--bg` nude, `--surface` rosé, `--text` ameixa quase preta, `--accent` bordô (botão, aviso, rótulo),
+  `--gold` nos fios e detalhes, `--sale-bg` framboesa no selo de promoção e `--save` verde. O rodapé é escuro.
+- **Formas e ritmo:** foto em arco (`media_shape`), a assinatura do tema; botão em pílula de 50px e cantos de 4px
+  no resto. Página de até 1400px e seções de 56 a 120px vezes `density`. O card é centrado, com o nome na fonte
+  dos títulos sobre a superfície rosé, e a foto entra multiplicada (`card_blend`): o fundo branco do produto some.
+- **Variações:** cabeçalho clássico, em linha ou mínimo; sacola lateral, central ou flutuante; rodapé em colunas,
+  centralizado ou marca grande; card clássico, em cartão ou em moldura; galeria ao lado, embaixo ou em grade;
+  filtros na lateral, no topo ou na gaveta; banner principal inteiro ou dividido, com vídeo; categorias em linha
+  ou em grade. Cada seção com foto escolhe a forma dela (arco, suave, reta, oval ou a do tema).
+- **Presets:** Rosé (o padrão), Noir (quase preto com dourado, Playfair em maiúsculas, tudo reto, card em cartão,
+  cabeçalho transparente) e Champagne (creme e caramelo, títulos em maiúsculas sem itálico, foto oval, card em
+  moldura, mais compacto).
+- **Fotos:** produto em fundo branco ou nude; nos banners, texturas (batom, pó, gota de sérum), frascos e
+  flores em luz suave, pele e mãos de perto, sem rosto identificável nem logo de marca.
+- **Evite:** cor fria ou saturada, título pesado ou sem serifa, canto reto em tudo (o arco é a identidade),
+  selo de desconto em excesso e linguagem de liquidação.
 
 ## As tonalidades
 
@@ -86,5 +112,5 @@ de nomes comuns) e escreve um `<style>` curto na página, por posição (`.optio
 
 ## Pull requests
 
-- Toda mudança entra por branch e pull request, com a label `headless-store`. O merge fica com quem revisa.
+- Toda mudança entra por branch e pull request. O merge fica com quem revisa.
 - A descrição é curta, em português: o que muda, por quê, o que quem usa precisa trocar e como foi conferido.

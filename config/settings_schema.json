@@ -1020,7 +1020,7 @@
     ],
     "default": "sidebar",
     "display": "dropdown",
-    "help": "No celular, os filtros abrem sempre na gaveta."
+    "help": "No celular, os filtros abrem sempre na gaveta. Eles vêm do cadastro dos produtos da loja: a marca, as categorias e os filtros de cada produto, como tom e acabamento."
   },
   {
     "id": "tones",

@@ -81,7 +81,8 @@ export function ListingContent({ model, listing, settings, empty, children, afte
   const current = options.find(([sort]) => sort === state.sort_by)?.[1] ?? LABELS.featured
   const filtering = Object.values(state.filters ?? {}).flat().length
   const filters = (model.settings.listing_filters as string) || 'sidebar'
-  const shown = filters === 'hidden' ? [] : facets
+  const shown =
+    filters === 'hidden' ? [] : facets.filter(({ param }) => (settings.filter_brands || !param.startsWith('brand')) && (settings.filter_categories || !param.startsWith('categor')))
   const about = settings.show_description !== false && description && state.page === 1 && (
     <section className="prose listing-about" dangerouslySetInnerHTML={{ __html: prose(description, 2) }} />
   )
@@ -131,7 +132,16 @@ export function ListingContent({ model, listing, settings, empty, children, afte
       </div>
 
       <div className="listing-body">
-        <Filters facets={shown} state={state} base={base} extra={extra} total={total} labels={LABELS} />
+        <Filters
+          facets={shown}
+          state={state}
+          base={base}
+          extra={extra}
+          total={total}
+          open={settings.filters_open === 'all' ? undefined : Number(settings.filters_open)}
+          exclusive={settings.filters_exclusive}
+          labels={LABELS}
+        />
         <div className="listing-results">
           {products.length > 0 ? (
             <Grid products={products} options={cardOptions(model.settings)} columns={settings.columns ?? 3} mobile={settings.columns_mobile ?? 2} eager={4} />
