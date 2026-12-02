@@ -16,6 +16,8 @@ const THUMB = { width: 72, height: 90 }
 const TILE = { width: 480, height: 600 }
 const KIT_LABELS = { add: 'Adicionar kit à sacola' }
 
+const cashbackText = (text: string) => text.replaceAll('{percentual}', '{percent}%').replaceAll('{valor}', '{value}').replaceAll('{minimo}', '{min}')
+
 type Panel = { id: string; title: string; open?: boolean; content: ReactNode }
 
 function Tabs({ panels }: { panels: Panel[] }) {
@@ -96,12 +98,20 @@ export default function ProductMain({ settings, store, model }: Props) {
         ratings={settings.show_ratings ? product.rated?.ratings : undefined}
         warranty={settings.show_warranty ? product.warranty : undefined}
         installments={settings.show_installments ? product.installments : undefined}
-        cashbacks={store.cashbacks}
+        cashbacks={settings.show_cashback ? store.cashbacks : []}
+        cashbackFormat={settings.cashback_format}
+        cashbackThreshold={settings.cashback_threshold}
+        cashbackFrom={settings.cashback_from}
         lowStock={settings.low_stock}
         groups={product.groups}
         sizes={PHOTO_SIZES}
         thumb={gallery === 'grid' ? TILE : THUMB}
-        labels={{ add: settings.add_label || 'Adicionar à sacola', groups: 'Outros tons e versões' }}
+        labels={{
+          add: settings.add_label || 'Adicionar à sacola',
+          groups: 'Outros tons e versões',
+          ...(settings.cashback_text && { cashback: cashbackText(settings.cashback_text) }),
+          ...(settings.cashback_from_text && { cashbackFrom: cashbackText(settings.cashback_from_text) }),
+        }}
       >
         {assurances.length > 0 && (
           <ul className="assurances">

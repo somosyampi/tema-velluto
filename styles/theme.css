@@ -3718,6 +3718,10 @@ button.gallery-main:enabled {
   color: var(--save);
 }
 
+.cashback-from {
+  color: var(--muted);
+}
+
 .stock-low {
   display: flex;
   gap: 8px;
