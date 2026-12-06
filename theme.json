@@ -1,6 +1,6 @@
 {
   "name": "Velluto",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "model": 2,
   "hosts": {
     "frame": [
@@ -19,14 +19,14 @@
       "Banner principal com vídeo, foto inteira ou dividida",
       "Presets Rosé, Noir e Champagne, cada um com o seu estilo",
       "Cores, fontes, botões, fotos e cards ajustáveis no editor",
+      "Landing pages com contagem regressiva, garantias e perguntas frequentes",
       "Filtros, ordenação e página de produto com parcelas e Pix"
     ],
     "changes": [
-      "Busca com termos sugeridos pela loja antes dos mais buscados, e o título dessa lista editável",
-      "Filtros com quantos grupos começam abertos, um aberto por vez e os filtros de marca e de categorias para ligar e desligar",
-      "Cashback no produto em percentual, em reais ou automático, com texto editável e aviso do valor mínimo",
-      "Desconto por quantidade, kits e compre junto com título e estilo, e o desconto pelo valor da compra com título e nota",
-      "Correção: as sugestões da busca abriam ao lado do campo, que ficava estreito no celular e largo demais no computador"
+      "Landing pages: a página de venda de um produto, com a compra que leva direto ao checkout ou abre o sacola",
+      "Seções da landing page: compra, contagem regressiva, pessoas na loja, compre junto, avaliações, garantias, perguntas frequentes e imagem e texto",
+      "As seções banners promocionais, texto com botão, carrossel de imagens, imagem com texto e texto, entre outras, também nas landing pages",
+      "As outras páginas da loja não mudam"
     ],
     "demo": "https://tema-velluto.yampi-store.com",
     "images": [
