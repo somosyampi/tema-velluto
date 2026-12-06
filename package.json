@@ -1,6 +1,6 @@
 {
   "name": "tema-velluto",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "O Velluto, tema da Yampi para lojas de beleza e cosméticos.",
   "license": "MIT",
   "private": true,
@@ -10,14 +10,14 @@
     "test": "node --test src/tones.test.ts"
   },
   "dependencies": {
-    "@yampi/store-components": "github:somosyampi/store-components#v0.4.1",
+    "@yampi/store-components": "github:somosyampi/store-components#v0.5.0",
     "react": "19.3.0",
     "react-dom": "19.3.0"
   },
   "peerDependencies": {
-    "@yampi/storefront-core": "^0.19.0"
+    "@yampi/storefront-core": "^0.20.0"
   },
   "devDependencies": {
-    "@yampi/storefront-core": "github:somosyampi/storefront-core#v0.19.0"
+    "@yampi/storefront-core": "github:somosyampi/storefront-core#v0.20.0"
   }
 }
