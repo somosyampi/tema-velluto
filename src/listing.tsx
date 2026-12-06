@@ -88,7 +88,7 @@ export function ListingContent({ model, listing, settings, empty, children, afte
   )
 
   return (
-    <div className="page listing" data-align={settings.title_align} data-filters={filters}>
+    <div data-yampi-listing="" className="page listing" data-align={settings.title_align} data-filters={filters}>
       <header className="listing-head">
         {settings.show_breadcrumbs !== false && <Crumbs trail={found?.parent ? [{ name: found.parent.name, href: `/${found.parent.slug}` }] : []} current={title} siteUrl={siteUrl} />}
         <h1>{title}</h1>
