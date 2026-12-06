@@ -12,10 +12,10 @@ import { Fragment, type ReactNode } from 'react'
 import { lines, type Props } from '../../src/shared'
 import { toneStyles, type Tone } from '../../src/tones'
 
-const PHOTO_SIZES = '(min-width: 900px) 52vw, 100vw'
-const THUMB = { width: 72, height: 90 }
-const TILE = { width: 480, height: 600 }
-const KIT_LABELS = { add: 'Adicionar kit à sacola' }
+export const PHOTO_SIZES = '(min-width: 900px) 52vw, 100vw'
+export const THUMB = { width: 72, height: 90 }
+export const TILE = { width: 480, height: 600 }
+export const KIT_LABELS = { add: 'Adicionar kit à sacola' }
 
 const cashbackText = (text: string) => text.replaceAll('{percentual}', '{percent}%').replaceAll('{valor}', '{value}').replaceAll('{minimo}', '{min}')
 

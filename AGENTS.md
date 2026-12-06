@@ -11,6 +11,7 @@ arquivo, como trabalhar no tema.
 - `config/`: as configurações globais (`settings_schema.json`) e os presets (Rosé, Noir e Champagne).
 - `sections/<nome>/`: o `schema.json`, que é o que o editor mostra, e o `index.tsx`, com o HTML da seção, que
   recebe as `SectionProps` do núcleo. Toda seção tem o seu `index.tsx`: o `src/page.tsx` só monta a página.
+  As do kit de conversão da landing page (`kit-*`) levam só o `index.tsx`: o schema delas vem do núcleo.
 - `templates/` e `groups/`: as seções iniciais de cada página, o cabeçalho e o rodapé.
 - `src/`: o Worker (`index.tsx`), a montagem da página (`page.tsx`), o código do navegador e as ilhas
   (`client.tsx`), o que mais de uma seção usa (`shared.tsx`, `card.tsx`, `listing.tsx`, `tones.ts` e
