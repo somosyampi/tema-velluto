@@ -2122,7 +2122,7 @@ body:has(.home > yampi-section:first-of-type > .hero:not([data-layout='split'], 
 }
 
 .quote blockquote {
-  font: italic var(--title-weight, 400) calc(clamp(19px, 1.6vw, 22px) * var(--scale)) / 1.45 var(--title);
+  font: italic 400 calc(clamp(19px, 1.6vw, 22px) * var(--scale)) / 1.45 var(--title);
 }
 
 .quote .byline {
@@ -2827,7 +2827,7 @@ body:has(.home > yampi-section:first-of-type > .hero:not([data-layout='split'], 
 }
 
 .shade-name {
-  font: italic var(--title-weight, 400) calc(clamp(26px, 2.6vw, 36px) * var(--scale)) / 1.1 var(--title);
+  font: italic 400 calc(clamp(26px, 2.6vw, 36px) * var(--scale)) / 1.1 var(--title);
 }
 
 .shade-product {
@@ -5518,4 +5518,71 @@ main[data-width='full'] .prose {
 
 main[data-width='full'] .block.banners {
   padding-inline: 0;
+}
+
+.product-about {
+  padding: 28px 0;
+  border-top: 1px solid var(--line);
+}
+
+.product-about > .eyebrow {
+  margin-bottom: 16px;
+}
+
+.product-about .prose {
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.specs {
+  margin: 0;
+}
+
+.specs div {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 9px 0;
+}
+
+.specs div::after {
+  order: 1;
+  flex: 1;
+  border-bottom: 1px dotted var(--line);
+  content: '';
+}
+
+.specs dt {
+  order: 0;
+  font: italic 400 calc(19px * var(--scale)) / 1.2 var(--title);
+}
+
+.specs dd {
+  order: 2;
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  text-align: right;
+}
+
+.specs-note {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.accordion .specs {
+  margin-bottom: 20px;
+}
+
+@media (min-width: 900px) {
+  [data-info='side'] .product-info {
+    position: static;
+  }
+
+  [data-info='side'] .gallery {
+    position: sticky;
+    top: calc(var(--header-height) + 24px);
+  }
 }

@@ -267,6 +267,25 @@
       "default": true
     },
     {
+      "id": "info_layout",
+      "type": "select",
+      "label": "Descrição e detalhes",
+      "group": "Conteúdo",
+      "default": "side",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "side",
+          "label": "Ao lado das fotos"
+        },
+        {
+          "value": "standard",
+          "label": "Acordeão ou abas"
+        }
+      ],
+      "help": "Ao lado das fotos: a descrição aberta e os detalhes em lista, enquanto as fotos acompanham a rolagem. Acordeão ou abas: como na configuração do tema."
+    },
+    {
       "id": "description_open",
       "type": "boolean",
       "label": "Descrição aberta",
