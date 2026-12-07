@@ -1,6 +1,6 @@
 {
   "name": "Velluto",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "model": 2,
   "hosts": {
     "frame": [
@@ -22,10 +22,36 @@
       "Landing pages com contagem regressiva, garantias e perguntas frequentes",
       "Filtros, ordenação e página de produto com parcelas e Pix"
     ],
+    "segments": [
+      "beleza"
+    ],
+    "features": [
+      "compre-o-look",
+      "amostras-de-cor",
+      "video-no-banner",
+      "kits-e-assinatura",
+      "tela-cheia",
+      "cabecalho-fixo",
+      "segunda-foto",
+      "perguntas-frequentes",
+      "filtros-sem-recarregar",
+      "busca-com-sugestoes",
+      "compra-rapida",
+      "formatos-de-carrinho",
+      "layouts-de-galeria",
+      "barra-de-compra-fixa",
+      "video-do-produto",
+      "cashback",
+      "preco-por-quantidade",
+      "compre-junto",
+      "avaliacoes-e-perguntas",
+      "estoque-baixo",
+      "depoimentos",
+      "landing-pages",
+      "estilos-prontos"
+    ],
     "changes": [
-      "Largura da página: contida ou em tela cheia, com banners até a borda e vitrine de 4 a 6 colunas nas telas grandes",
-      "Descrição aberta ao lado das fotos, que acompanham a rolagem, e detalhes numa lista elegante; a opção Acordeão ou abas mantém o layout atual",
-      "Especificações do produto em lista de nome e valor quando o texto do lojista traz esses pares"
+      "O catálogo de temas mostra os segmentos e os recursos do tema, para quem procura um tema filtrar por eles"
     ],
     "demo": "https://tema-velluto.yampi-store.com",
     "images": [
