@@ -1,6 +1,6 @@
 {
   "name": "Ingredientes e benefícios",
-  "icon": "flask",
+  "icon": "lab-test",
   "pages": [
     "home",
     "product",
