@@ -1,6 +1,6 @@
 {
   "name": "Velluto",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "model": 2,
   "hosts": {
     "frame": [
@@ -51,7 +51,7 @@
       "estilos-prontos"
     ],
     "changes": [
-      "Todas as seções aparecem com ícone na lista do editor: algumas ficavam sem ele"
+      "Capturas do catálogo refeitas com o novo nome da loja de demonstração"
     ],
     "demo": "https://tema-velluto.yampi-store.com",
     "images": [
