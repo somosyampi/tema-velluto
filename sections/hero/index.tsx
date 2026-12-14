@@ -1,5 +1,5 @@
-import type { Banner } from '@yampi/store-components/lib/home'
-import { fill } from '@yampi/store-components/lib/labels'
+import type { Banner } from '@useyampi/store-components/lib/home'
+import { fill } from '@useyampi/store-components/lib/labels'
 import { useId, type CSSProperties } from 'react'
 import { Action, Art, Title, cta, type Props } from '../../src/shared'
 

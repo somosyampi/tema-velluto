@@ -1,5 +1,5 @@
-import { Prose } from '@yampi/store-components/prose'
-import { RichText } from '@yampi/store-components/rich-text'
+import { Prose } from '@useyampi/store-components/prose'
+import { RichText } from '@useyampi/store-components/rich-text'
 import { Action, Block, Title, cta, type Props, type Settings } from '../../src/shared'
 
 export function Callout({ settings, storeUrl, className }: { settings: Settings; storeUrl: string; className: string }) {

@@ -1,4 +1,4 @@
-import type { CardProduct } from '@yampi/store-components/lib/types'
+import type { CardProduct } from '@useyampi/store-components/lib/types'
 import { ExampleGrid, Grid, cardOptions } from '../../src/card'
 import { Action, Block, Frame, Head, cta, exampleBanner, type Props } from '../../src/shared'
 

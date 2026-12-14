@@ -1,4 +1,4 @@
-import type { IconShape } from '@yampi/store-components/lib/home'
+import type { IconShape } from '@useyampi/store-components/lib/home'
 
 export const ICONS: Record<string, IconShape> = {
   "money": {

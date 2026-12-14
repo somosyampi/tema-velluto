@@ -1,7 +1,7 @@
-import { CartButton } from '@yampi/store-components/cart'
-import { CloseIcon, MenuIcon, SearchIcon } from '@yampi/store-components/icons'
-import { Menu } from '@yampi/store-components/menu'
-import { SearchBox } from '@yampi/store-components/search'
+import { CartButton } from '@useyampi/store-components/cart'
+import { CloseIcon, MenuIcon, SearchIcon } from '@useyampi/store-components/icons'
+import { Menu } from '@useyampi/store-components/menu'
+import { SearchBox } from '@useyampi/store-components/search'
 import type { Props } from '../../src/shared'
 import Image from '../../src/shims/image'
 
