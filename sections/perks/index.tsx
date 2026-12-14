@@ -1,4 +1,4 @@
-import type { Store } from '@yampi/storefront-core/model'
+import type { Store } from '@useyampi/storefront-core/model'
 import type { CSSProperties } from 'react'
 import { ICONS } from '../../src/icons'
 import { Block, type Props, type Settings } from '../../src/shared'

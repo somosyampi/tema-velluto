@@ -1,4 +1,4 @@
-import type { CollectionValue } from '@yampi/storefront-core/model'
+import type { CollectionValue } from '@useyampi/storefront-core/model'
 import { ExampleGrid, Grid, cardOptions } from '../../src/card'
 import { Block, Head, Hint, type Props } from '../../src/shared'
 

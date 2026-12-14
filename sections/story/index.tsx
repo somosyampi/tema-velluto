@@ -1,6 +1,6 @@
-import type { Banner } from '@yampi/store-components/lib/home'
-import { Prose } from '@yampi/store-components/prose'
-import { RichText } from '@yampi/store-components/rich-text'
+import type { Banner } from '@useyampi/store-components/lib/home'
+import { Prose } from '@useyampi/store-components/prose'
+import { RichText } from '@useyampi/store-components/rich-text'
 import { Action, Block, Frame, Title, cta, exampleBanner, examples, type Props } from '../../src/shared'
 
 export default function Story({ settings, store, preview }: Props) {

@@ -1,4 +1,4 @@
-import type { Variation } from '@yampi/store-components/lib/types'
+import type { Variation } from '@useyampi/store-components/lib/types'
 
 export type Tone = { name: string | null; color: string | null }
 

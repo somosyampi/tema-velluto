@@ -1,6 +1,6 @@
 {
   "name": "Velluto",
-  "version": "1.4.4",
+  "version": "1.4.5",
   "model": 2,
   "hosts": {
     "frame": [
@@ -51,7 +51,7 @@
       "estilos-prontos"
     ],
     "changes": [
-      "Produtos e coleções com o endereço \"categoria\", \"colecao\" ou \"promocao\" voltam a ter o link certo"
+      "Ajustes internos, sem mudança na loja."
     ],
     "demo": "https://tema-velluto.yampi-store.com",
     "images": [
